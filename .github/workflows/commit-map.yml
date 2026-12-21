@@ -9,5 +9,6 @@ jobs:
       - { name: Extract published snapshot, run: 'git show fa23d61:assets/commit-map.svg > "$RUNNER_TEMP/snapshot.svg"' }
       - { uses: actions/checkout@v4, with: { repository: yoshi389111/github-profile-3d-contrib, ref: e235d118909be71eb7edb05482a3de4e76156df3, path: upstream, persist-credentials: false } }
       - { uses: actions/setup-node@v4, with: { node-version: 20 } }
+      - { name: Flatten angle, run: "grep -q 'const ANGLE = 30;' upstream/src/create-3d-contrib.ts && sed -i 's/const ANGLE = 30;/const ANGLE = 20;/' upstream/src/create-3d-contrib.ts" }
       - { name: Render GitBlock, run: 'cp .github/scripts/render_gitblock.ts upstream/src/render-snapshot.ts && cd upstream && npm ci --ignore-scripts && npx ts-node --transpile-only src/render-snapshot.ts "$RUNNER_TEMP/snapshot.svg" "$RUNNER_TEMP/commit-map.svg"' }
       - { uses: actions/upload-artifact@v4, with: { name: gitblock-snapshot, path: '${{ runner.temp }}/commit-map.svg' } }
