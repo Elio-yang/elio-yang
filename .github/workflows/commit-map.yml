@@ -5,7 +5,7 @@ concurrency: {group: commit-map, cancel-in-progress: false}
 # Daily trigger is gated to every third UTC day to avoid month-boundary resets.
 jobs:
   gate: {runs-on: ubuntu-latest, outputs: {run: '${{ steps.cadence.outputs.run }}'}, steps: [{id: cadence, env: {EVENT: '${{ github.event_name }}'}, run: 'if [ "$EVENT" = workflow_dispatch ] || [ $(( $(date -u +%s) / 86400 % 3 )) -eq 0 ]; then echo "run=true" >> "$GITHUB_OUTPUT"; else echo "run=false" >> "$GITHUB_OUTPUT"; fi'}]}
-  render:
+  scan:
     needs: gate
     if: "${{ needs.gate.outputs.run == 'true' }}"
     permissions: {contents: read}
@@ -13,10 +13,19 @@ jobs:
     steps:
       - {uses: actions/checkout@v4, with: {persist-credentials: false}}
       - {name: Scan accessible branches, env: {PROFILE_SCAN_TOKEN: '${{ secrets.PROFILE_SCAN_TOKEN }}'}, run: 'python .github/scripts/commit_map.py'}
+      - {uses: actions/upload-artifact@v4, with: {name: scan-snapshot, path: assets/commit-map.svg, if-no-files-found: error}}
+  render:
+    needs: scan
+    permissions: {contents: read}
+    runs-on: ubuntu-latest
+    steps:
+      - {uses: actions/checkout@v4, with: {persist-credentials: false}}
+      - {uses: actions/download-artifact@v4, with: {name: scan-snapshot, path: '${{ runner.temp }}/snapshot'}}
+      
       - {uses: actions/checkout@v4, with: {repository: yoshi389111/github-profile-3d-contrib, ref: e235d118909be71eb7edb05482a3de4e76156df3, path: upstream, persist-credentials: false}}
       - {uses: actions/setup-node@v4, with: {node-version: 20}}
       - {name: Flatten angle, run: "grep -q 'const ANGLE = 30;' upstream/src/create-3d-contrib.ts && sed -i 's/const ANGLE = 30;/const ANGLE = 20;/' upstream/src/create-3d-contrib.ts"}
-      - {name: Render GitBlock, run: 'cp .github/scripts/render_gitblock.ts upstream/src/render-snapshot.ts && cd upstream && npm ci --ignore-scripts && npx ts-node --transpile-only src/render-snapshot.ts "$GITHUB_WORKSPACE/assets/commit-map.svg" "$RUNNER_TEMP/commit-map.svg"'}
+      - {name: Render GitBlock, run: 'cp .github/scripts/render_gitblock.ts upstream/src/render-snapshot.ts && cd upstream && npm ci --ignore-scripts && npx ts-node --transpile-only src/render-snapshot.ts "$RUNNER_TEMP/snapshot/commit-map.svg" "$RUNNER_TEMP/commit-map.svg"'}
       - {uses: actions/upload-artifact@v4, with: {name: commit-map, path: '${{ runner.temp }}/commit-map.svg', if-no-files-found: error}}
   publish:
     needs: render
