@@ -20,4 +20,4 @@ I am also interested in making cryptographic protocols (e.g., ORAM, PIR/DEPIR an
 
 ![Commit activity across accessible branches](assets/commit-map.svg)
 
-Unique commits attributed to my GitHub account in the last 365 UTC days across repositories accessible to the scanner, including non-default branches. Deduplicated by SHA; this is a custom snapshot, not GitHub's contribution graph. [How this map works](COMMIT_MAP.md)
+
