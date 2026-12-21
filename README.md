@@ -15,3 +15,9 @@ Recently, I have focused on understanding and addressing performance issues (e.g
 ### Cryptographic protocols
 
 I am also interested in making cryptographic protocols (e.g., ORAM, PIR/DEPIR and FHE) more practical using GPUs and TEEs.
+
+## Commit activity
+
+![Commit activity across accessible branches](assets/commit-map.svg)
+
+Unique commits in the last 365 days across accessible branches, including non-default branches. This is a custom map, not GitHub's contribution graph.
