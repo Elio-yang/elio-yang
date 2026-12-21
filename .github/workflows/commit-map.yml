@@ -9,7 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Render published snapshot
-        run: python .github/scripts/commit_map.py
+        run: python .github/scripts/render_3d.py
       - name: Commit aggregate map
         run: |
             git config user.name "github-actions[bot]"
