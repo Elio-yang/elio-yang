@@ -1,371 +1,2340 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="175" viewBox="0 0 800 175" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="240" viewBox="0 0 800 240" role="img">
 <title>508 unique commits across accessible branches, 2025-12-22 to 2026-12-21</title>
-<rect width="800" height="175" rx="12" fill="#ffffff"/>
-<text x="20" y="26" font-family="sans-serif" font-size="16" font-weight="bold" fill="#24292f">508 unique commits · last 365 days</text>
-<rect x="20" y="57" width="11" height="11" rx="2" fill="#ebedf0"><title>2025-12-22: 0 commits</title></rect>
-<rect x="20" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2025-12-23: 0 commits</title></rect>
-<rect x="20" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2025-12-24: 0 commits</title></rect>
-<rect x="20" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2025-12-25: 0 commits</title></rect>
-<rect x="20" y="113" width="11" height="11" rx="2" fill="#ebedf0"><title>2025-12-26: 0 commits</title></rect>
-<rect x="20" y="127" width="11" height="11" rx="2" fill="#ebedf0"><title>2025-12-27: 0 commits</title></rect>
-<rect x="34" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2025-12-28: 0 commits</title></rect>
-<rect x="34" y="57" width="11" height="11" rx="2" fill="#ebedf0"><title>2025-12-29: 0 commits</title></rect>
-<rect x="34" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2025-12-30: 0 commits</title></rect>
-<rect x="34" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2025-12-31: 0 commits</title></rect>
-<rect x="34" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-01-01: 0 commits</title></rect>
-<rect x="34" y="113" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-01-02: 0 commits</title></rect>
-<rect x="34" y="127" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-01-03: 0 commits</title></rect>
-<rect x="48" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-01-04: 0 commits</title></rect>
-<rect x="48" y="57" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-01-05: 0 commits</title></rect>
-<rect x="48" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-01-06: 0 commits</title></rect>
-<rect x="48" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-01-07: 0 commits</title></rect>
-<rect x="48" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-01-08: 0 commits</title></rect>
-<rect x="48" y="113" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-01-09: 0 commits</title></rect>
-<rect x="48" y="127" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-01-10: 0 commits</title></rect>
-<rect x="62" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-01-11: 0 commits</title></rect>
-<rect x="62" y="57" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-01-12: 0 commits</title></rect>
-<rect x="62" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-01-13: 0 commits</title></rect>
-<rect x="62" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-01-14: 0 commits</title></rect>
-<rect x="62" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-01-15: 0 commits</title></rect>
-<rect x="62" y="113" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-01-16: 0 commits</title></rect>
-<rect x="62" y="127" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-01-17: 0 commits</title></rect>
-<rect x="76" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-01-18: 0 commits</title></rect>
-<rect x="76" y="57" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-01-19: 0 commits</title></rect>
-<rect x="76" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-01-20: 0 commits</title></rect>
-<rect x="76" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-01-21: 0 commits</title></rect>
-<rect x="76" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-01-22: 0 commits</title></rect>
-<rect x="76" y="113" width="11" height="11" rx="2" fill="#9be9a8"><title>2026-01-23: 1 commits</title></rect>
-<rect x="76" y="127" width="11" height="11" rx="2" fill="#30a14e"><title>2026-01-24: 4 commits</title></rect>
-<rect x="90" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-01-25: 0 commits</title></rect>
-<rect x="90" y="57" width="11" height="11" rx="2" fill="#40c463"><title>2026-01-26: 2 commits</title></rect>
-<rect x="90" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-01-27: 0 commits</title></rect>
-<rect x="90" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-01-28: 0 commits</title></rect>
-<rect x="90" y="99" width="11" height="11" rx="2" fill="#40c463"><title>2026-01-29: 3 commits</title></rect>
-<rect x="90" y="113" width="11" height="11" rx="2" fill="#40c463"><title>2026-01-30: 2 commits</title></rect>
-<rect x="90" y="127" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-01-31: 0 commits</title></rect>
-<rect x="104" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-02-01: 0 commits</title></rect>
-<rect x="104" y="57" width="11" height="11" rx="2" fill="#40c463"><title>2026-02-02: 2 commits</title></rect>
-<rect x="104" y="71" width="11" height="11" rx="2" fill="#30a14e"><title>2026-02-03: 4 commits</title></rect>
-<rect x="104" y="85" width="11" height="11" rx="2" fill="#40c463"><title>2026-02-04: 3 commits</title></rect>
-<rect x="104" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-02-05: 0 commits</title></rect>
-<rect x="104" y="113" width="11" height="11" rx="2" fill="#30a14e"><title>2026-02-06: 5 commits</title></rect>
-<rect x="104" y="127" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-02-07: 0 commits</title></rect>
-<rect x="118" y="43" width="11" height="11" rx="2" fill="#9be9a8"><title>2026-02-08: 1 commits</title></rect>
-<rect x="118" y="57" width="11" height="11" rx="2" fill="#9be9a8"><title>2026-02-09: 1 commits</title></rect>
-<rect x="118" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-02-10: 0 commits</title></rect>
-<rect x="118" y="85" width="11" height="11" rx="2" fill="#216e39"><title>2026-02-11: 35 commits</title></rect>
-<rect x="118" y="99" width="11" height="11" rx="2" fill="#216e39"><title>2026-02-12: 8 commits</title></rect>
-<rect x="118" y="113" width="11" height="11" rx="2" fill="#30a14e"><title>2026-02-13: 5 commits</title></rect>
-<rect x="118" y="127" width="11" height="11" rx="2" fill="#9be9a8"><title>2026-02-14: 1 commits</title></rect>
-<rect x="132" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-02-15: 0 commits</title></rect>
-<rect x="132" y="57" width="11" height="11" rx="2" fill="#9be9a8"><title>2026-02-16: 1 commits</title></rect>
-<rect x="132" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-02-17: 0 commits</title></rect>
-<rect x="132" y="85" width="11" height="11" rx="2" fill="#40c463"><title>2026-02-18: 2 commits</title></rect>
-<rect x="132" y="99" width="11" height="11" rx="2" fill="#30a14e"><title>2026-02-19: 6 commits</title></rect>
-<rect x="132" y="113" width="11" height="11" rx="2" fill="#216e39"><title>2026-02-20: 21 commits</title></rect>
-<rect x="132" y="127" width="11" height="11" rx="2" fill="#30a14e"><title>2026-02-21: 6 commits</title></rect>
-<rect x="146" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-02-22: 0 commits</title></rect>
-<rect x="146" y="57" width="11" height="11" rx="2" fill="#30a14e"><title>2026-02-23: 5 commits</title></rect>
-<rect x="146" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-02-24: 0 commits</title></rect>
-<rect x="146" y="85" width="11" height="11" rx="2" fill="#9be9a8"><title>2026-02-25: 1 commits</title></rect>
-<rect x="146" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-02-26: 0 commits</title></rect>
-<rect x="146" y="113" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-02-27: 0 commits</title></rect>
-<rect x="146" y="127" width="11" height="11" rx="2" fill="#40c463"><title>2026-02-28: 2 commits</title></rect>
-<rect x="160" y="43" width="11" height="11" rx="2" fill="#9be9a8"><title>2026-03-01: 1 commits</title></rect>
-<rect x="160" y="57" width="11" height="11" rx="2" fill="#9be9a8"><title>2026-03-02: 1 commits</title></rect>
-<rect x="160" y="71" width="11" height="11" rx="2" fill="#40c463"><title>2026-03-03: 3 commits</title></rect>
-<rect x="160" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-03-04: 0 commits</title></rect>
-<rect x="160" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-03-05: 0 commits</title></rect>
-<rect x="160" y="113" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-03-06: 0 commits</title></rect>
-<rect x="160" y="127" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-03-07: 0 commits</title></rect>
-<rect x="174" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-03-08: 0 commits</title></rect>
-<rect x="174" y="57" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-03-09: 0 commits</title></rect>
-<rect x="174" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-03-10: 0 commits</title></rect>
-<rect x="174" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-03-11: 0 commits</title></rect>
-<rect x="174" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-03-12: 0 commits</title></rect>
-<rect x="174" y="113" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-03-13: 0 commits</title></rect>
-<rect x="174" y="127" width="11" height="11" rx="2" fill="#9be9a8"><title>2026-03-14: 1 commits</title></rect>
-<rect x="188" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-03-15: 0 commits</title></rect>
-<rect x="188" y="57" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-03-16: 0 commits</title></rect>
-<rect x="188" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-03-17: 0 commits</title></rect>
-<rect x="188" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-03-18: 0 commits</title></rect>
-<rect x="188" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-03-19: 0 commits</title></rect>
-<rect x="188" y="113" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-03-20: 0 commits</title></rect>
-<rect x="188" y="127" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-03-21: 0 commits</title></rect>
-<rect x="202" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-03-22: 0 commits</title></rect>
-<rect x="202" y="57" width="11" height="11" rx="2" fill="#30a14e"><title>2026-03-23: 4 commits</title></rect>
-<rect x="202" y="71" width="11" height="11" rx="2" fill="#30a14e"><title>2026-03-24: 5 commits</title></rect>
-<rect x="202" y="85" width="11" height="11" rx="2" fill="#9be9a8"><title>2026-03-25: 1 commits</title></rect>
-<rect x="202" y="99" width="11" height="11" rx="2" fill="#40c463"><title>2026-03-26: 2 commits</title></rect>
-<rect x="202" y="113" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-03-27: 0 commits</title></rect>
-<rect x="202" y="127" width="11" height="11" rx="2" fill="#30a14e"><title>2026-03-28: 5 commits</title></rect>
-<rect x="216" y="43" width="11" height="11" rx="2" fill="#9be9a8"><title>2026-03-29: 1 commits</title></rect>
-<rect x="216" y="57" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-03-30: 0 commits</title></rect>
-<rect x="216" y="71" width="11" height="11" rx="2" fill="#40c463"><title>2026-03-31: 2 commits</title></rect>
-<rect x="216" y="85" width="11" height="11" rx="2" fill="#9be9a8"><title>2026-04-01: 1 commits</title></rect>
-<rect x="216" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-04-02: 0 commits</title></rect>
-<rect x="216" y="113" width="11" height="11" rx="2" fill="#30a14e"><title>2026-04-03: 4 commits</title></rect>
-<rect x="216" y="127" width="11" height="11" rx="2" fill="#9be9a8"><title>2026-04-04: 1 commits</title></rect>
-<rect x="230" y="43" width="11" height="11" rx="2" fill="#30a14e"><title>2026-04-05: 4 commits</title></rect>
-<rect x="230" y="57" width="11" height="11" rx="2" fill="#9be9a8"><title>2026-04-06: 1 commits</title></rect>
-<rect x="230" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-04-07: 0 commits</title></rect>
-<rect x="230" y="85" width="11" height="11" rx="2" fill="#40c463"><title>2026-04-08: 2 commits</title></rect>
-<rect x="230" y="99" width="11" height="11" rx="2" fill="#216e39"><title>2026-04-09: 7 commits</title></rect>
-<rect x="230" y="113" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-04-10: 0 commits</title></rect>
-<rect x="230" y="127" width="11" height="11" rx="2" fill="#216e39"><title>2026-04-11: 8 commits</title></rect>
-<rect x="244" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-04-12: 0 commits</title></rect>
-<rect x="244" y="57" width="11" height="11" rx="2" fill="#40c463"><title>2026-04-13: 2 commits</title></rect>
-<rect x="244" y="71" width="11" height="11" rx="2" fill="#9be9a8"><title>2026-04-14: 1 commits</title></rect>
-<rect x="244" y="85" width="11" height="11" rx="2" fill="#40c463"><title>2026-04-15: 2 commits</title></rect>
-<rect x="244" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-04-16: 0 commits</title></rect>
-<rect x="244" y="113" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-04-17: 0 commits</title></rect>
-<rect x="244" y="127" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-04-18: 0 commits</title></rect>
-<rect x="258" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-04-19: 0 commits</title></rect>
-<rect x="258" y="57" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-04-20: 0 commits</title></rect>
-<rect x="258" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-04-21: 0 commits</title></rect>
-<rect x="258" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-04-22: 0 commits</title></rect>
-<rect x="258" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-04-23: 0 commits</title></rect>
-<rect x="258" y="113" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-04-24: 0 commits</title></rect>
-<rect x="258" y="127" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-04-25: 0 commits</title></rect>
-<rect x="272" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-04-26: 0 commits</title></rect>
-<rect x="272" y="57" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-04-27: 0 commits</title></rect>
-<rect x="272" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-04-28: 0 commits</title></rect>
-<rect x="272" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-04-29: 0 commits</title></rect>
-<rect x="272" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-04-30: 0 commits</title></rect>
-<rect x="272" y="113" width="11" height="11" rx="2" fill="#9be9a8"><title>2026-05-01: 1 commits</title></rect>
-<rect x="272" y="127" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-05-02: 0 commits</title></rect>
-<rect x="286" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-05-03: 0 commits</title></rect>
-<rect x="286" y="57" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-05-04: 0 commits</title></rect>
-<rect x="286" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-05-05: 0 commits</title></rect>
-<rect x="286" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-05-06: 0 commits</title></rect>
-<rect x="286" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-05-07: 0 commits</title></rect>
-<rect x="286" y="113" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-05-08: 0 commits</title></rect>
-<rect x="286" y="127" width="11" height="11" rx="2" fill="#40c463"><title>2026-05-09: 2 commits</title></rect>
-<rect x="300" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-05-10: 0 commits</title></rect>
-<rect x="300" y="57" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-05-11: 0 commits</title></rect>
-<rect x="300" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-05-12: 0 commits</title></rect>
-<rect x="300" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-05-13: 0 commits</title></rect>
-<rect x="300" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-05-14: 0 commits</title></rect>
-<rect x="300" y="113" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-05-15: 0 commits</title></rect>
-<rect x="300" y="127" width="11" height="11" rx="2" fill="#30a14e"><title>2026-05-16: 5 commits</title></rect>
-<rect x="314" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-05-17: 0 commits</title></rect>
-<rect x="314" y="57" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-05-18: 0 commits</title></rect>
-<rect x="314" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-05-19: 0 commits</title></rect>
-<rect x="314" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-05-20: 0 commits</title></rect>
-<rect x="314" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-05-21: 0 commits</title></rect>
-<rect x="314" y="113" width="11" height="11" rx="2" fill="#9be9a8"><title>2026-05-22: 1 commits</title></rect>
-<rect x="314" y="127" width="11" height="11" rx="2" fill="#9be9a8"><title>2026-05-23: 1 commits</title></rect>
-<rect x="328" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-05-24: 0 commits</title></rect>
-<rect x="328" y="57" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-05-25: 0 commits</title></rect>
-<rect x="328" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-05-26: 0 commits</title></rect>
-<rect x="328" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-05-27: 0 commits</title></rect>
-<rect x="328" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-05-28: 0 commits</title></rect>
-<rect x="328" y="113" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-05-29: 0 commits</title></rect>
-<rect x="328" y="127" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-05-30: 0 commits</title></rect>
-<rect x="342" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-05-31: 0 commits</title></rect>
-<rect x="342" y="57" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-06-01: 0 commits</title></rect>
-<rect x="342" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-06-02: 0 commits</title></rect>
-<rect x="342" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-06-03: 0 commits</title></rect>
-<rect x="342" y="99" width="11" height="11" rx="2" fill="#40c463"><title>2026-06-04: 2 commits</title></rect>
-<rect x="342" y="113" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-06-05: 0 commits</title></rect>
-<rect x="342" y="127" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-06-06: 0 commits</title></rect>
-<rect x="356" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-06-07: 0 commits</title></rect>
-<rect x="356" y="57" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-06-08: 0 commits</title></rect>
-<rect x="356" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-06-09: 0 commits</title></rect>
-<rect x="356" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-06-10: 0 commits</title></rect>
-<rect x="356" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-06-11: 0 commits</title></rect>
-<rect x="356" y="113" width="11" height="11" rx="2" fill="#9be9a8"><title>2026-06-12: 1 commits</title></rect>
-<rect x="356" y="127" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-06-13: 0 commits</title></rect>
-<rect x="370" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-06-14: 0 commits</title></rect>
-<rect x="370" y="57" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-06-15: 0 commits</title></rect>
-<rect x="370" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-06-16: 0 commits</title></rect>
-<rect x="370" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-06-17: 0 commits</title></rect>
-<rect x="370" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-06-18: 0 commits</title></rect>
-<rect x="370" y="113" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-06-19: 0 commits</title></rect>
-<rect x="370" y="127" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-06-20: 0 commits</title></rect>
-<rect x="384" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-06-21: 0 commits</title></rect>
-<rect x="384" y="57" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-06-22: 0 commits</title></rect>
-<rect x="384" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-06-23: 0 commits</title></rect>
-<rect x="384" y="85" width="11" height="11" rx="2" fill="#216e39"><title>2026-06-24: 8 commits</title></rect>
-<rect x="384" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-06-25: 0 commits</title></rect>
-<rect x="384" y="113" width="11" height="11" rx="2" fill="#9be9a8"><title>2026-06-26: 1 commits</title></rect>
-<rect x="384" y="127" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-06-27: 0 commits</title></rect>
-<rect x="398" y="43" width="11" height="11" rx="2" fill="#9be9a8"><title>2026-06-28: 1 commits</title></rect>
-<rect x="398" y="57" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-06-29: 0 commits</title></rect>
-<rect x="398" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-06-30: 0 commits</title></rect>
-<rect x="398" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-07-01: 0 commits</title></rect>
-<rect x="398" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-07-02: 0 commits</title></rect>
-<rect x="398" y="113" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-07-03: 0 commits</title></rect>
-<rect x="398" y="127" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-07-04: 0 commits</title></rect>
-<rect x="412" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-07-05: 0 commits</title></rect>
-<rect x="412" y="57" width="11" height="11" rx="2" fill="#40c463"><title>2026-07-06: 2 commits</title></rect>
-<rect x="412" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-07-07: 0 commits</title></rect>
-<rect x="412" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-07-08: 0 commits</title></rect>
-<rect x="412" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-07-09: 0 commits</title></rect>
-<rect x="412" y="113" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-07-10: 0 commits</title></rect>
-<rect x="412" y="127" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-07-11: 0 commits</title></rect>
-<rect x="426" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-07-12: 0 commits</title></rect>
-<rect x="426" y="57" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-07-13: 0 commits</title></rect>
-<rect x="426" y="71" width="11" height="11" rx="2" fill="#9be9a8"><title>2026-07-14: 1 commits</title></rect>
-<rect x="426" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-07-15: 0 commits</title></rect>
-<rect x="426" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-07-16: 0 commits</title></rect>
-<rect x="426" y="113" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-07-17: 0 commits</title></rect>
-<rect x="426" y="127" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-07-18: 0 commits</title></rect>
-<rect x="440" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-07-19: 0 commits</title></rect>
-<rect x="440" y="57" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-07-20: 0 commits</title></rect>
-<rect x="440" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-07-21: 0 commits</title></rect>
-<rect x="440" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-07-22: 0 commits</title></rect>
-<rect x="440" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-07-23: 0 commits</title></rect>
-<rect x="440" y="113" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-07-24: 0 commits</title></rect>
-<rect x="440" y="127" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-07-25: 0 commits</title></rect>
-<rect x="454" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-07-26: 0 commits</title></rect>
-<rect x="454" y="57" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-07-27: 0 commits</title></rect>
-<rect x="454" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-07-28: 0 commits</title></rect>
-<rect x="454" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-07-29: 0 commits</title></rect>
-<rect x="454" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-07-30: 0 commits</title></rect>
-<rect x="454" y="113" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-07-31: 0 commits</title></rect>
-<rect x="454" y="127" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-08-01: 0 commits</title></rect>
-<rect x="468" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-08-02: 0 commits</title></rect>
-<rect x="468" y="57" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-08-03: 0 commits</title></rect>
-<rect x="468" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-08-04: 0 commits</title></rect>
-<rect x="468" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-08-05: 0 commits</title></rect>
-<rect x="468" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-08-06: 0 commits</title></rect>
-<rect x="468" y="113" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-08-07: 0 commits</title></rect>
-<rect x="468" y="127" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-08-08: 0 commits</title></rect>
-<rect x="482" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-08-09: 0 commits</title></rect>
-<rect x="482" y="57" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-08-10: 0 commits</title></rect>
-<rect x="482" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-08-11: 0 commits</title></rect>
-<rect x="482" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-08-12: 0 commits</title></rect>
-<rect x="482" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-08-13: 0 commits</title></rect>
-<rect x="482" y="113" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-08-14: 0 commits</title></rect>
-<rect x="482" y="127" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-08-15: 0 commits</title></rect>
-<rect x="496" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-08-16: 0 commits</title></rect>
-<rect x="496" y="57" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-08-17: 0 commits</title></rect>
-<rect x="496" y="71" width="11" height="11" rx="2" fill="#9be9a8"><title>2026-08-18: 1 commits</title></rect>
-<rect x="496" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-08-19: 0 commits</title></rect>
-<rect x="496" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-08-20: 0 commits</title></rect>
-<rect x="496" y="113" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-08-21: 0 commits</title></rect>
-<rect x="496" y="127" width="11" height="11" rx="2" fill="#40c463"><title>2026-08-22: 2 commits</title></rect>
-<rect x="510" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-08-23: 0 commits</title></rect>
-<rect x="510" y="57" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-08-24: 0 commits</title></rect>
-<rect x="510" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-08-25: 0 commits</title></rect>
-<rect x="510" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-08-26: 0 commits</title></rect>
-<rect x="510" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-08-27: 0 commits</title></rect>
-<rect x="510" y="113" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-08-28: 0 commits</title></rect>
-<rect x="510" y="127" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-08-29: 0 commits</title></rect>
-<rect x="524" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-08-30: 0 commits</title></rect>
-<rect x="524" y="57" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-08-31: 0 commits</title></rect>
-<rect x="524" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-09-01: 0 commits</title></rect>
-<rect x="524" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-09-02: 0 commits</title></rect>
-<rect x="524" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-09-03: 0 commits</title></rect>
-<rect x="524" y="113" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-09-04: 0 commits</title></rect>
-<rect x="524" y="127" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-09-05: 0 commits</title></rect>
-<rect x="538" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-09-06: 0 commits</title></rect>
-<rect x="538" y="57" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-09-07: 0 commits</title></rect>
-<rect x="538" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-09-08: 0 commits</title></rect>
-<rect x="538" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-09-09: 0 commits</title></rect>
-<rect x="538" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-09-10: 0 commits</title></rect>
-<rect x="538" y="113" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-09-11: 0 commits</title></rect>
-<rect x="538" y="127" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-09-12: 0 commits</title></rect>
-<rect x="552" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-09-13: 0 commits</title></rect>
-<rect x="552" y="57" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-09-14: 0 commits</title></rect>
-<rect x="552" y="71" width="11" height="11" rx="2" fill="#9be9a8"><title>2026-09-15: 1 commits</title></rect>
-<rect x="552" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-09-16: 0 commits</title></rect>
-<rect x="552" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-09-17: 0 commits</title></rect>
-<rect x="552" y="113" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-09-18: 0 commits</title></rect>
-<rect x="552" y="127" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-09-19: 0 commits</title></rect>
-<rect x="566" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-09-20: 0 commits</title></rect>
-<rect x="566" y="57" width="11" height="11" rx="2" fill="#9be9a8"><title>2026-09-21: 1 commits</title></rect>
-<rect x="566" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-09-22: 0 commits</title></rect>
-<rect x="566" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-09-23: 0 commits</title></rect>
-<rect x="566" y="99" width="11" height="11" rx="2" fill="#30a14e"><title>2026-09-24: 6 commits</title></rect>
-<rect x="566" y="113" width="11" height="11" rx="2" fill="#30a14e"><title>2026-09-25: 4 commits</title></rect>
-<rect x="566" y="127" width="11" height="11" rx="2" fill="#30a14e"><title>2026-09-26: 4 commits</title></rect>
-<rect x="580" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-09-27: 0 commits</title></rect>
-<rect x="580" y="57" width="11" height="11" rx="2" fill="#30a14e"><title>2026-09-28: 5 commits</title></rect>
-<rect x="580" y="71" width="11" height="11" rx="2" fill="#216e39"><title>2026-09-29: 11 commits</title></rect>
-<rect x="580" y="85" width="11" height="11" rx="2" fill="#30a14e"><title>2026-09-30: 6 commits</title></rect>
-<rect x="580" y="99" width="11" height="11" rx="2" fill="#216e39"><title>2026-10-01: 14 commits</title></rect>
-<rect x="580" y="113" width="11" height="11" rx="2" fill="#30a14e"><title>2026-10-02: 4 commits</title></rect>
-<rect x="580" y="127" width="11" height="11" rx="2" fill="#30a14e"><title>2026-10-03: 6 commits</title></rect>
-<rect x="594" y="43" width="11" height="11" rx="2" fill="#40c463"><title>2026-10-04: 2 commits</title></rect>
-<rect x="594" y="57" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-10-05: 0 commits</title></rect>
-<rect x="594" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-10-06: 0 commits</title></rect>
-<rect x="594" y="85" width="11" height="11" rx="2" fill="#40c463"><title>2026-10-07: 2 commits</title></rect>
-<rect x="594" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-10-08: 0 commits</title></rect>
-<rect x="594" y="113" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-10-09: 0 commits</title></rect>
-<rect x="594" y="127" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-10-10: 0 commits</title></rect>
-<rect x="608" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-10-11: 0 commits</title></rect>
-<rect x="608" y="57" width="11" height="11" rx="2" fill="#40c463"><title>2026-10-12: 3 commits</title></rect>
-<rect x="608" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-10-13: 0 commits</title></rect>
-<rect x="608" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-10-14: 0 commits</title></rect>
-<rect x="608" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-10-15: 0 commits</title></rect>
-<rect x="608" y="113" width="11" height="11" rx="2" fill="#40c463"><title>2026-10-16: 3 commits</title></rect>
-<rect x="608" y="127" width="11" height="11" rx="2" fill="#30a14e"><title>2026-10-17: 6 commits</title></rect>
-<rect x="622" y="43" width="11" height="11" rx="2" fill="#30a14e"><title>2026-10-18: 4 commits</title></rect>
-<rect x="622" y="57" width="11" height="11" rx="2" fill="#30a14e"><title>2026-10-19: 5 commits</title></rect>
-<rect x="622" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-10-20: 0 commits</title></rect>
-<rect x="622" y="85" width="11" height="11" rx="2" fill="#216e39"><title>2026-10-21: 25 commits</title></rect>
-<rect x="622" y="99" width="11" height="11" rx="2" fill="#40c463"><title>2026-10-22: 2 commits</title></rect>
-<rect x="622" y="113" width="11" height="11" rx="2" fill="#216e39"><title>2026-10-23: 13 commits</title></rect>
-<rect x="622" y="127" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-10-24: 0 commits</title></rect>
-<rect x="636" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-10-25: 0 commits</title></rect>
-<rect x="636" y="57" width="11" height="11" rx="2" fill="#40c463"><title>2026-10-26: 2 commits</title></rect>
-<rect x="636" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-10-27: 0 commits</title></rect>
-<rect x="636" y="85" width="11" height="11" rx="2" fill="#216e39"><title>2026-10-28: 17 commits</title></rect>
-<rect x="636" y="99" width="11" height="11" rx="2" fill="#216e39"><title>2026-10-29: 12 commits</title></rect>
-<rect x="636" y="113" width="11" height="11" rx="2" fill="#30a14e"><title>2026-10-30: 4 commits</title></rect>
-<rect x="636" y="127" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-10-31: 0 commits</title></rect>
-<rect x="650" y="43" width="11" height="11" rx="2" fill="#216e39"><title>2026-11-01: 7 commits</title></rect>
-<rect x="650" y="57" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-11-02: 0 commits</title></rect>
-<rect x="650" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-11-03: 0 commits</title></rect>
-<rect x="650" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-11-04: 0 commits</title></rect>
-<rect x="650" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-11-05: 0 commits</title></rect>
-<rect x="650" y="113" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-11-06: 0 commits</title></rect>
-<rect x="650" y="127" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-11-07: 0 commits</title></rect>
-<rect x="664" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-11-08: 0 commits</title></rect>
-<rect x="664" y="57" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-11-09: 0 commits</title></rect>
-<rect x="664" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-11-10: 0 commits</title></rect>
-<rect x="664" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-11-11: 0 commits</title></rect>
-<rect x="664" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-11-12: 0 commits</title></rect>
-<rect x="664" y="113" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-11-13: 0 commits</title></rect>
-<rect x="664" y="127" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-11-14: 0 commits</title></rect>
-<rect x="678" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-11-15: 0 commits</title></rect>
-<rect x="678" y="57" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-11-16: 0 commits</title></rect>
-<rect x="678" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-11-17: 0 commits</title></rect>
-<rect x="678" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-11-18: 0 commits</title></rect>
-<rect x="678" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-11-19: 0 commits</title></rect>
-<rect x="678" y="113" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-11-20: 0 commits</title></rect>
-<rect x="678" y="127" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-11-21: 0 commits</title></rect>
-<rect x="692" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-11-22: 0 commits</title></rect>
-<rect x="692" y="57" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-11-23: 0 commits</title></rect>
-<rect x="692" y="71" width="11" height="11" rx="2" fill="#216e39"><title>2026-11-24: 11 commits</title></rect>
-<rect x="692" y="85" width="11" height="11" rx="2" fill="#216e39"><title>2026-11-25: 75 commits</title></rect>
-<rect x="692" y="99" width="11" height="11" rx="2" fill="#216e39"><title>2026-11-26: 7 commits</title></rect>
-<rect x="692" y="113" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-11-27: 0 commits</title></rect>
-<rect x="692" y="127" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-11-28: 0 commits</title></rect>
-<rect x="706" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-11-29: 0 commits</title></rect>
-<rect x="706" y="57" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-11-30: 0 commits</title></rect>
-<rect x="706" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-12-01: 0 commits</title></rect>
-<rect x="706" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-12-02: 0 commits</title></rect>
-<rect x="706" y="99" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-12-03: 0 commits</title></rect>
-<rect x="706" y="113" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-12-04: 0 commits</title></rect>
-<rect x="706" y="127" width="11" height="11" rx="2" fill="#9be9a8"><title>2026-12-05: 1 commits</title></rect>
-<rect x="720" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-12-06: 0 commits</title></rect>
-<rect x="720" y="57" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-12-07: 0 commits</title></rect>
-<rect x="720" y="71" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-12-08: 0 commits</title></rect>
-<rect x="720" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-12-09: 0 commits</title></rect>
-<rect x="720" y="99" width="11" height="11" rx="2" fill="#40c463"><title>2026-12-10: 2 commits</title></rect>
-<rect x="720" y="113" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-12-11: 0 commits</title></rect>
-<rect x="720" y="127" width="11" height="11" rx="2" fill="#40c463"><title>2026-12-12: 2 commits</title></rect>
-<rect x="734" y="43" width="11" height="11" rx="2" fill="#40c463"><title>2026-12-13: 3 commits</title></rect>
-<rect x="734" y="57" width="11" height="11" rx="2" fill="#9be9a8"><title>2026-12-14: 1 commits</title></rect>
-<rect x="734" y="71" width="11" height="11" rx="2" fill="#30a14e"><title>2026-12-15: 5 commits</title></rect>
-<rect x="734" y="85" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-12-16: 0 commits</title></rect>
-<rect x="734" y="99" width="11" height="11" rx="2" fill="#40c463"><title>2026-12-17: 3 commits</title></rect>
-<rect x="734" y="113" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-12-18: 0 commits</title></rect>
-<rect x="734" y="127" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-12-19: 0 commits</title></rect>
-<rect x="748" y="43" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-12-20: 0 commits</title></rect>
-<rect x="748" y="57" width="11" height="11" rx="2" fill="#216e39"><title>2026-12-21: 20 commits</title></rect>
-<text x="20" y="158" font-family="sans-serif" font-size="12" fill="#57606a">2025-12-22 — 2026-12-21 UTC · unique SHAs on accessible branches</text>
+<rect width="800" height="240" rx="12" fill="#ffffff"/>
+<text x="22" y="28" font-family="sans-serif" font-size="17" font-weight="bold" fill="#24292f">508 unique commits</text>
+<text x="22" y="47" font-family="sans-serif" font-size="11" fill="#57606a">365 days · height shows commits per day</text>
+<g><title>2025-12-28: 0 commits</title>
+<path d="M35,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M41,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M35,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-01-04: 0 commits</title>
+<path d="M48,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M54,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M48,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-01-11: 0 commits</title>
+<path d="M61,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M67,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M61,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-01-18: 0 commits</title>
+<path d="M74,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M80,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M74,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-01-25: 0 commits</title>
+<path d="M87,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M93,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M87,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-02-01: 0 commits</title>
+<path d="M100,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M106,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M100,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-02-08: 1 commits</title>
+<path d="M113,153.87 l6,3 v1.13 l-6,-3 Z" fill="#58b86c"/>
+<path d="M119,156.87 l6,-3 v1.13 l-6,3 Z" fill="#399a53"/>
+<path d="M113,153.87 l6,-3 l6,3 l-6,3 Z" fill="#9be9a8" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="119" cy="153.87" rx="2.1" ry="1" fill="#58b86c" opacity=".55"/>
+</g>
+<g><title>2026-02-15: 0 commits</title>
+<path d="M126,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M132,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M126,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-02-22: 0 commits</title>
+<path d="M139,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M145,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M139,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-03-01: 1 commits</title>
+<path d="M152,153.87 l6,3 v1.13 l-6,-3 Z" fill="#58b86c"/>
+<path d="M158,156.87 l6,-3 v1.13 l-6,3 Z" fill="#399a53"/>
+<path d="M152,153.87 l6,-3 l6,3 l-6,3 Z" fill="#9be9a8" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="158" cy="153.87" rx="2.1" ry="1" fill="#58b86c" opacity=".55"/>
+</g>
+<g><title>2026-03-08: 0 commits</title>
+<path d="M165,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M171,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M165,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-03-15: 0 commits</title>
+<path d="M178,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M184,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M178,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-03-22: 0 commits</title>
+<path d="M191,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M197,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M191,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-03-29: 1 commits</title>
+<path d="M204,153.87 l6,3 v1.13 l-6,-3 Z" fill="#58b86c"/>
+<path d="M210,156.87 l6,-3 v1.13 l-6,3 Z" fill="#399a53"/>
+<path d="M204,153.87 l6,-3 l6,3 l-6,3 Z" fill="#9be9a8" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="210" cy="153.87" rx="2.1" ry="1" fill="#58b86c" opacity=".55"/>
+</g>
+<g><title>2026-04-05: 4 commits</title>
+<path d="M217,150.47 l6,3 v4.53 l-6,-3 Z" fill="#20853f"/>
+<path d="M223,153.47 l6,-3 v4.53 l-6,3 Z" fill="#176b33"/>
+<path d="M217,153.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M217,152.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M217,151.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M217,150.47 l6,-3 l6,3 l-6,3 Z" fill="#30a14e" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="223" cy="150.47" rx="2.1" ry="1" fill="#20853f" opacity=".55"/>
+</g>
+<g><title>2026-04-12: 0 commits</title>
+<path d="M230,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M236,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M230,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-04-19: 0 commits</title>
+<path d="M243,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M249,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M243,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-04-26: 0 commits</title>
+<path d="M256,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M262,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M256,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-05-03: 0 commits</title>
+<path d="M269,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M275,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M269,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-05-10: 0 commits</title>
+<path d="M282,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M288,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M282,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-05-17: 0 commits</title>
+<path d="M295,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M301,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M295,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-05-24: 0 commits</title>
+<path d="M308,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M314,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M308,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-05-31: 0 commits</title>
+<path d="M321,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M327,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M321,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-06-07: 0 commits</title>
+<path d="M334,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M340,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M334,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-06-14: 0 commits</title>
+<path d="M347,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M353,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M347,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-06-21: 0 commits</title>
+<path d="M360,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M366,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M360,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-06-28: 1 commits</title>
+<path d="M373,153.87 l6,3 v1.13 l-6,-3 Z" fill="#58b86c"/>
+<path d="M379,156.87 l6,-3 v1.13 l-6,3 Z" fill="#399a53"/>
+<path d="M373,153.87 l6,-3 l6,3 l-6,3 Z" fill="#9be9a8" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="379" cy="153.87" rx="2.1" ry="1" fill="#58b86c" opacity=".55"/>
+</g>
+<g><title>2026-07-05: 0 commits</title>
+<path d="M386,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M392,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M386,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-07-12: 0 commits</title>
+<path d="M399,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M405,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M399,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-07-19: 0 commits</title>
+<path d="M412,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M418,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M412,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-07-26: 0 commits</title>
+<path d="M425,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M431,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M425,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-08-02: 0 commits</title>
+<path d="M438,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M444,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M438,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-08-09: 0 commits</title>
+<path d="M451,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M457,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M451,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-08-16: 0 commits</title>
+<path d="M464,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M470,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M464,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-08-23: 0 commits</title>
+<path d="M477,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M483,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M477,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-08-30: 0 commits</title>
+<path d="M490,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M496,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M490,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-09-06: 0 commits</title>
+<path d="M503,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M509,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M503,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-09-13: 0 commits</title>
+<path d="M516,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M522,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M516,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-09-20: 0 commits</title>
+<path d="M529,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M535,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M529,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-09-27: 0 commits</title>
+<path d="M542,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M548,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M542,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-10-04: 2 commits</title>
+<path d="M555,152.73 l6,3 v2.27 l-6,-3 Z" fill="#279c4a"/>
+<path d="M561,155.73 l6,-3 v2.27 l-6,3 Z" fill="#1e7f3d"/>
+<path d="M555,153.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M555,152.73 l6,-3 l6,3 l-6,3 Z" fill="#40c463" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="561" cy="152.73" rx="2.1" ry="1" fill="#279c4a" opacity=".55"/>
+</g>
+<g><title>2026-10-11: 0 commits</title>
+<path d="M568,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M574,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M568,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-10-18: 4 commits</title>
+<path d="M581,150.47 l6,3 v4.53 l-6,-3 Z" fill="#20853f"/>
+<path d="M587,153.47 l6,-3 v4.53 l-6,3 Z" fill="#176b33"/>
+<path d="M581,153.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M581,152.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M581,151.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M581,150.47 l6,-3 l6,3 l-6,3 Z" fill="#30a14e" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="587" cy="150.47" rx="2.1" ry="1" fill="#20853f" opacity=".55"/>
+</g>
+<g><title>2026-10-25: 0 commits</title>
+<path d="M594,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M600,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M594,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-11-01: 7 commits</title>
+<path d="M607,147.07 l6,3 v7.93 l-6,-3 Z" fill="#195b30"/>
+<path d="M613,150.07 l6,-3 v7.93 l-6,3 Z" fill="#104a25"/>
+<path d="M607,153.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M607,152.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M607,151.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M607,150.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M607,149.33 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M607,148.20 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M607,147.07 l6,-3 l6,3 l-6,3 Z" fill="#216e39" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="613" cy="147.07" rx="2.1" ry="1" fill="#195b30" opacity=".55"/>
+</g>
+<g><title>2026-11-08: 0 commits</title>
+<path d="M620,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M626,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M620,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-11-15: 0 commits</title>
+<path d="M633,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M639,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M633,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-11-22: 0 commits</title>
+<path d="M646,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M652,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M646,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-11-29: 0 commits</title>
+<path d="M659,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M665,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M659,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-12-06: 0 commits</title>
+<path d="M672,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M678,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M672,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-12-13: 3 commits</title>
+<path d="M685,151.60 l6,3 v3.40 l-6,-3 Z" fill="#279c4a"/>
+<path d="M691,154.60 l6,-3 v3.40 l-6,3 Z" fill="#1e7f3d"/>
+<path d="M685,153.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M685,152.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M685,151.60 l6,-3 l6,3 l-6,3 Z" fill="#40c463" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="691" cy="151.60" rx="2.1" ry="1" fill="#279c4a" opacity=".55"/>
+</g>
+<g><title>2026-12-20: 0 commits</title>
+<path d="M698,155.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M704,158.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M698,155.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2025-12-22: 0 commits</title>
+<path d="M28,162.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M34,165.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M28,162.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2025-12-29: 0 commits</title>
+<path d="M41,162.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M47,165.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M41,162.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-01-05: 0 commits</title>
+<path d="M54,162.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M60,165.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M54,162.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-01-12: 0 commits</title>
+<path d="M67,162.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M73,165.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M67,162.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-01-19: 0 commits</title>
+<path d="M80,162.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M86,165.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M80,162.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-01-26: 2 commits</title>
+<path d="M93,159.73 l6,3 v2.27 l-6,-3 Z" fill="#279c4a"/>
+<path d="M99,162.73 l6,-3 v2.27 l-6,3 Z" fill="#1e7f3d"/>
+<path d="M93,160.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M93,159.73 l6,-3 l6,3 l-6,3 Z" fill="#40c463" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="99" cy="159.73" rx="2.1" ry="1" fill="#279c4a" opacity=".55"/>
+</g>
+<g><title>2026-02-02: 2 commits</title>
+<path d="M106,159.73 l6,3 v2.27 l-6,-3 Z" fill="#279c4a"/>
+<path d="M112,162.73 l6,-3 v2.27 l-6,3 Z" fill="#1e7f3d"/>
+<path d="M106,160.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M106,159.73 l6,-3 l6,3 l-6,3 Z" fill="#40c463" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="112" cy="159.73" rx="2.1" ry="1" fill="#279c4a" opacity=".55"/>
+</g>
+<g><title>2026-02-09: 1 commits</title>
+<path d="M119,160.87 l6,3 v1.13 l-6,-3 Z" fill="#58b86c"/>
+<path d="M125,163.87 l6,-3 v1.13 l-6,3 Z" fill="#399a53"/>
+<path d="M119,160.87 l6,-3 l6,3 l-6,3 Z" fill="#9be9a8" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="125" cy="160.87" rx="2.1" ry="1" fill="#58b86c" opacity=".55"/>
+</g>
+<g><title>2026-02-16: 1 commits</title>
+<path d="M132,160.87 l6,3 v1.13 l-6,-3 Z" fill="#58b86c"/>
+<path d="M138,163.87 l6,-3 v1.13 l-6,3 Z" fill="#399a53"/>
+<path d="M132,160.87 l6,-3 l6,3 l-6,3 Z" fill="#9be9a8" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="138" cy="160.87" rx="2.1" ry="1" fill="#58b86c" opacity=".55"/>
+</g>
+<g><title>2026-02-23: 5 commits</title>
+<path d="M145,156.33 l6,3 v5.67 l-6,-3 Z" fill="#20853f"/>
+<path d="M151,159.33 l6,-3 v5.67 l-6,3 Z" fill="#176b33"/>
+<path d="M145,160.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M145,159.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M145,158.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M145,157.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M145,156.33 l6,-3 l6,3 l-6,3 Z" fill="#30a14e" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="151" cy="156.33" rx="2.1" ry="1" fill="#20853f" opacity=".55"/>
+</g>
+<g><title>2026-03-02: 1 commits</title>
+<path d="M158,160.87 l6,3 v1.13 l-6,-3 Z" fill="#58b86c"/>
+<path d="M164,163.87 l6,-3 v1.13 l-6,3 Z" fill="#399a53"/>
+<path d="M158,160.87 l6,-3 l6,3 l-6,3 Z" fill="#9be9a8" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="164" cy="160.87" rx="2.1" ry="1" fill="#58b86c" opacity=".55"/>
+</g>
+<g><title>2026-03-09: 0 commits</title>
+<path d="M171,162.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M177,165.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M171,162.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-03-16: 0 commits</title>
+<path d="M184,162.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M190,165.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M184,162.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-03-23: 4 commits</title>
+<path d="M197,157.47 l6,3 v4.53 l-6,-3 Z" fill="#20853f"/>
+<path d="M203,160.47 l6,-3 v4.53 l-6,3 Z" fill="#176b33"/>
+<path d="M197,160.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M197,159.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M197,158.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M197,157.47 l6,-3 l6,3 l-6,3 Z" fill="#30a14e" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="203" cy="157.47" rx="2.1" ry="1" fill="#20853f" opacity=".55"/>
+</g>
+<g><title>2026-03-30: 0 commits</title>
+<path d="M210,162.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M216,165.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M210,162.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-04-06: 1 commits</title>
+<path d="M223,160.87 l6,3 v1.13 l-6,-3 Z" fill="#58b86c"/>
+<path d="M229,163.87 l6,-3 v1.13 l-6,3 Z" fill="#399a53"/>
+<path d="M223,160.87 l6,-3 l6,3 l-6,3 Z" fill="#9be9a8" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="229" cy="160.87" rx="2.1" ry="1" fill="#58b86c" opacity=".55"/>
+</g>
+<g><title>2026-04-13: 2 commits</title>
+<path d="M236,159.73 l6,3 v2.27 l-6,-3 Z" fill="#279c4a"/>
+<path d="M242,162.73 l6,-3 v2.27 l-6,3 Z" fill="#1e7f3d"/>
+<path d="M236,160.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M236,159.73 l6,-3 l6,3 l-6,3 Z" fill="#40c463" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="242" cy="159.73" rx="2.1" ry="1" fill="#279c4a" opacity=".55"/>
+</g>
+<g><title>2026-04-20: 0 commits</title>
+<path d="M249,162.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M255,165.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M249,162.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-04-27: 0 commits</title>
+<path d="M262,162.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M268,165.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M262,162.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-05-04: 0 commits</title>
+<path d="M275,162.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M281,165.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M275,162.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-05-11: 0 commits</title>
+<path d="M288,162.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M294,165.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M288,162.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-05-18: 0 commits</title>
+<path d="M301,162.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M307,165.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M301,162.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-05-25: 0 commits</title>
+<path d="M314,162.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M320,165.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M314,162.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-06-01: 0 commits</title>
+<path d="M327,162.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M333,165.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M327,162.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-06-08: 0 commits</title>
+<path d="M340,162.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M346,165.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M340,162.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-06-15: 0 commits</title>
+<path d="M353,162.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M359,165.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M353,162.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-06-22: 0 commits</title>
+<path d="M366,162.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M372,165.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M366,162.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-06-29: 0 commits</title>
+<path d="M379,162.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M385,165.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M379,162.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-07-06: 2 commits</title>
+<path d="M392,159.73 l6,3 v2.27 l-6,-3 Z" fill="#279c4a"/>
+<path d="M398,162.73 l6,-3 v2.27 l-6,3 Z" fill="#1e7f3d"/>
+<path d="M392,160.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M392,159.73 l6,-3 l6,3 l-6,3 Z" fill="#40c463" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="398" cy="159.73" rx="2.1" ry="1" fill="#279c4a" opacity=".55"/>
+</g>
+<g><title>2026-07-13: 0 commits</title>
+<path d="M405,162.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M411,165.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M405,162.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-07-20: 0 commits</title>
+<path d="M418,162.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M424,165.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M418,162.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-07-27: 0 commits</title>
+<path d="M431,162.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M437,165.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M431,162.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-08-03: 0 commits</title>
+<path d="M444,162.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M450,165.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M444,162.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-08-10: 0 commits</title>
+<path d="M457,162.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M463,165.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M457,162.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-08-17: 0 commits</title>
+<path d="M470,162.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M476,165.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M470,162.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-08-24: 0 commits</title>
+<path d="M483,162.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M489,165.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M483,162.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-08-31: 0 commits</title>
+<path d="M496,162.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M502,165.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M496,162.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-09-07: 0 commits</title>
+<path d="M509,162.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M515,165.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M509,162.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-09-14: 0 commits</title>
+<path d="M522,162.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M528,165.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M522,162.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-09-21: 1 commits</title>
+<path d="M535,160.87 l6,3 v1.13 l-6,-3 Z" fill="#58b86c"/>
+<path d="M541,163.87 l6,-3 v1.13 l-6,3 Z" fill="#399a53"/>
+<path d="M535,160.87 l6,-3 l6,3 l-6,3 Z" fill="#9be9a8" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="541" cy="160.87" rx="2.1" ry="1" fill="#58b86c" opacity=".55"/>
+</g>
+<g><title>2026-09-28: 5 commits</title>
+<path d="M548,156.33 l6,3 v5.67 l-6,-3 Z" fill="#20853f"/>
+<path d="M554,159.33 l6,-3 v5.67 l-6,3 Z" fill="#176b33"/>
+<path d="M548,160.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M548,159.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M548,158.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M548,157.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M548,156.33 l6,-3 l6,3 l-6,3 Z" fill="#30a14e" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="554" cy="156.33" rx="2.1" ry="1" fill="#20853f" opacity=".55"/>
+</g>
+<g><title>2026-10-05: 0 commits</title>
+<path d="M561,162.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M567,165.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M561,162.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-10-12: 3 commits</title>
+<path d="M574,158.60 l6,3 v3.40 l-6,-3 Z" fill="#279c4a"/>
+<path d="M580,161.60 l6,-3 v3.40 l-6,3 Z" fill="#1e7f3d"/>
+<path d="M574,160.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M574,159.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M574,158.60 l6,-3 l6,3 l-6,3 Z" fill="#40c463" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="580" cy="158.60" rx="2.1" ry="1" fill="#279c4a" opacity=".55"/>
+</g>
+<g><title>2026-10-19: 5 commits</title>
+<path d="M587,156.33 l6,3 v5.67 l-6,-3 Z" fill="#20853f"/>
+<path d="M593,159.33 l6,-3 v5.67 l-6,3 Z" fill="#176b33"/>
+<path d="M587,160.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M587,159.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M587,158.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M587,157.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M587,156.33 l6,-3 l6,3 l-6,3 Z" fill="#30a14e" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="593" cy="156.33" rx="2.1" ry="1" fill="#20853f" opacity=".55"/>
+</g>
+<g><title>2026-10-26: 2 commits</title>
+<path d="M600,159.73 l6,3 v2.27 l-6,-3 Z" fill="#279c4a"/>
+<path d="M606,162.73 l6,-3 v2.27 l-6,3 Z" fill="#1e7f3d"/>
+<path d="M600,160.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M600,159.73 l6,-3 l6,3 l-6,3 Z" fill="#40c463" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="606" cy="159.73" rx="2.1" ry="1" fill="#279c4a" opacity=".55"/>
+</g>
+<g><title>2026-11-02: 0 commits</title>
+<path d="M613,162.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M619,165.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M613,162.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-11-09: 0 commits</title>
+<path d="M626,162.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M632,165.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M626,162.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-11-16: 0 commits</title>
+<path d="M639,162.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M645,165.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M639,162.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-11-23: 0 commits</title>
+<path d="M652,162.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M658,165.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M652,162.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-11-30: 0 commits</title>
+<path d="M665,162.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M671,165.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M665,162.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-12-07: 0 commits</title>
+<path d="M678,162.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M684,165.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M678,162.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-12-14: 1 commits</title>
+<path d="M691,160.87 l6,3 v1.13 l-6,-3 Z" fill="#58b86c"/>
+<path d="M697,163.87 l6,-3 v1.13 l-6,3 Z" fill="#399a53"/>
+<path d="M691,160.87 l6,-3 l6,3 l-6,3 Z" fill="#9be9a8" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="697" cy="160.87" rx="2.1" ry="1" fill="#58b86c" opacity=".55"/>
+</g>
+<g><title>2026-12-21: 20 commits</title>
+<path d="M704,139.33 l6,3 v22.67 l-6,-3 Z" fill="#195b30"/>
+<path d="M710,142.33 l6,-3 v22.67 l-6,3 Z" fill="#104a25"/>
+<path d="M704,160.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M704,159.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M704,158.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M704,157.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M704,156.33 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M704,155.20 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M704,154.07 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M704,152.93 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M704,151.80 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M704,150.67 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M704,149.53 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M704,148.40 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M704,147.27 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M704,146.13 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M704,145.00 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M704,143.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M704,142.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M704,141.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M704,140.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M704,139.33 l6,-3 l6,3 l-6,3 Z" fill="#216e39" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="710" cy="139.33" rx="2.1" ry="1" fill="#195b30" opacity=".55"/>
+</g>
+<g><title>2025-12-23: 0 commits</title>
+<path d="M34,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M40,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M34,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2025-12-30: 0 commits</title>
+<path d="M47,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M53,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M47,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-01-06: 0 commits</title>
+<path d="M60,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M66,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M60,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-01-13: 0 commits</title>
+<path d="M73,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M79,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M73,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-01-20: 0 commits</title>
+<path d="M86,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M92,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M86,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-01-27: 0 commits</title>
+<path d="M99,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M105,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M99,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-02-03: 4 commits</title>
+<path d="M112,164.47 l6,3 v4.53 l-6,-3 Z" fill="#20853f"/>
+<path d="M118,167.47 l6,-3 v4.53 l-6,3 Z" fill="#176b33"/>
+<path d="M112,167.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M112,166.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M112,165.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M112,164.47 l6,-3 l6,3 l-6,3 Z" fill="#30a14e" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="118" cy="164.47" rx="2.1" ry="1" fill="#20853f" opacity=".55"/>
+</g>
+<g><title>2026-02-10: 0 commits</title>
+<path d="M125,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M131,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M125,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-02-17: 0 commits</title>
+<path d="M138,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M144,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M138,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-02-24: 0 commits</title>
+<path d="M151,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M157,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M151,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-03-03: 3 commits</title>
+<path d="M164,165.60 l6,3 v3.40 l-6,-3 Z" fill="#279c4a"/>
+<path d="M170,168.60 l6,-3 v3.40 l-6,3 Z" fill="#1e7f3d"/>
+<path d="M164,167.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M164,166.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M164,165.60 l6,-3 l6,3 l-6,3 Z" fill="#40c463" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="170" cy="165.60" rx="2.1" ry="1" fill="#279c4a" opacity=".55"/>
+</g>
+<g><title>2026-03-10: 0 commits</title>
+<path d="M177,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M183,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M177,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-03-17: 0 commits</title>
+<path d="M190,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M196,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M190,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-03-24: 5 commits</title>
+<path d="M203,163.33 l6,3 v5.67 l-6,-3 Z" fill="#20853f"/>
+<path d="M209,166.33 l6,-3 v5.67 l-6,3 Z" fill="#176b33"/>
+<path d="M203,167.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M203,166.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M203,165.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M203,164.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M203,163.33 l6,-3 l6,3 l-6,3 Z" fill="#30a14e" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="209" cy="163.33" rx="2.1" ry="1" fill="#20853f" opacity=".55"/>
+</g>
+<g><title>2026-03-31: 2 commits</title>
+<path d="M216,166.73 l6,3 v2.27 l-6,-3 Z" fill="#279c4a"/>
+<path d="M222,169.73 l6,-3 v2.27 l-6,3 Z" fill="#1e7f3d"/>
+<path d="M216,167.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M216,166.73 l6,-3 l6,3 l-6,3 Z" fill="#40c463" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="222" cy="166.73" rx="2.1" ry="1" fill="#279c4a" opacity=".55"/>
+</g>
+<g><title>2026-04-07: 0 commits</title>
+<path d="M229,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M235,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M229,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-04-14: 1 commits</title>
+<path d="M242,167.87 l6,3 v1.13 l-6,-3 Z" fill="#58b86c"/>
+<path d="M248,170.87 l6,-3 v1.13 l-6,3 Z" fill="#399a53"/>
+<path d="M242,167.87 l6,-3 l6,3 l-6,3 Z" fill="#9be9a8" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="248" cy="167.87" rx="2.1" ry="1" fill="#58b86c" opacity=".55"/>
+</g>
+<g><title>2026-04-21: 0 commits</title>
+<path d="M255,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M261,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M255,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-04-28: 0 commits</title>
+<path d="M268,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M274,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M268,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-05-05: 0 commits</title>
+<path d="M281,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M287,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M281,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-05-12: 0 commits</title>
+<path d="M294,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M300,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M294,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-05-19: 0 commits</title>
+<path d="M307,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M313,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M307,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-05-26: 0 commits</title>
+<path d="M320,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M326,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M320,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-06-02: 0 commits</title>
+<path d="M333,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M339,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M333,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-06-09: 0 commits</title>
+<path d="M346,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M352,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M346,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-06-16: 0 commits</title>
+<path d="M359,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M365,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M359,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-06-23: 0 commits</title>
+<path d="M372,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M378,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M372,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-06-30: 0 commits</title>
+<path d="M385,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M391,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M385,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-07-07: 0 commits</title>
+<path d="M398,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M404,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M398,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-07-14: 1 commits</title>
+<path d="M411,167.87 l6,3 v1.13 l-6,-3 Z" fill="#58b86c"/>
+<path d="M417,170.87 l6,-3 v1.13 l-6,3 Z" fill="#399a53"/>
+<path d="M411,167.87 l6,-3 l6,3 l-6,3 Z" fill="#9be9a8" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="417" cy="167.87" rx="2.1" ry="1" fill="#58b86c" opacity=".55"/>
+</g>
+<g><title>2026-07-21: 0 commits</title>
+<path d="M424,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M430,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M424,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-07-28: 0 commits</title>
+<path d="M437,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M443,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M437,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-08-04: 0 commits</title>
+<path d="M450,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M456,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M450,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-08-11: 0 commits</title>
+<path d="M463,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M469,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M463,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-08-18: 1 commits</title>
+<path d="M476,167.87 l6,3 v1.13 l-6,-3 Z" fill="#58b86c"/>
+<path d="M482,170.87 l6,-3 v1.13 l-6,3 Z" fill="#399a53"/>
+<path d="M476,167.87 l6,-3 l6,3 l-6,3 Z" fill="#9be9a8" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="482" cy="167.87" rx="2.1" ry="1" fill="#58b86c" opacity=".55"/>
+</g>
+<g><title>2026-08-25: 0 commits</title>
+<path d="M489,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M495,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M489,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-09-01: 0 commits</title>
+<path d="M502,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M508,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M502,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-09-08: 0 commits</title>
+<path d="M515,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M521,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M515,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-09-15: 1 commits</title>
+<path d="M528,167.87 l6,3 v1.13 l-6,-3 Z" fill="#58b86c"/>
+<path d="M534,170.87 l6,-3 v1.13 l-6,3 Z" fill="#399a53"/>
+<path d="M528,167.87 l6,-3 l6,3 l-6,3 Z" fill="#9be9a8" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="534" cy="167.87" rx="2.1" ry="1" fill="#58b86c" opacity=".55"/>
+</g>
+<g><title>2026-09-22: 0 commits</title>
+<path d="M541,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M547,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M541,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-09-29: 11 commits</title>
+<path d="M554,156.53 l6,3 v12.47 l-6,-3 Z" fill="#195b30"/>
+<path d="M560,159.53 l6,-3 v12.47 l-6,3 Z" fill="#104a25"/>
+<path d="M554,167.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M554,166.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M554,165.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M554,164.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M554,163.33 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M554,162.20 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M554,161.07 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M554,159.93 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M554,158.80 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M554,157.67 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M554,156.53 l6,-3 l6,3 l-6,3 Z" fill="#216e39" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="560" cy="156.53" rx="2.1" ry="1" fill="#195b30" opacity=".55"/>
+</g>
+<g><title>2026-10-06: 0 commits</title>
+<path d="M567,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M573,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M567,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-10-13: 0 commits</title>
+<path d="M580,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M586,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M580,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-10-20: 0 commits</title>
+<path d="M593,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M599,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M593,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-10-27: 0 commits</title>
+<path d="M606,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M612,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M606,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-11-03: 0 commits</title>
+<path d="M619,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M625,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M619,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-11-10: 0 commits</title>
+<path d="M632,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M638,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M632,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-11-17: 0 commits</title>
+<path d="M645,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M651,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M645,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-11-24: 11 commits</title>
+<path d="M658,156.53 l6,3 v12.47 l-6,-3 Z" fill="#195b30"/>
+<path d="M664,159.53 l6,-3 v12.47 l-6,3 Z" fill="#104a25"/>
+<path d="M658,167.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M658,166.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M658,165.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M658,164.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M658,163.33 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M658,162.20 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M658,161.07 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M658,159.93 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M658,158.80 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M658,157.67 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M658,156.53 l6,-3 l6,3 l-6,3 Z" fill="#216e39" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="664" cy="156.53" rx="2.1" ry="1" fill="#195b30" opacity=".55"/>
+</g>
+<g><title>2026-12-01: 0 commits</title>
+<path d="M671,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M677,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M671,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-12-08: 0 commits</title>
+<path d="M684,169.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M690,172.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M684,169.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-12-15: 5 commits</title>
+<path d="M697,163.33 l6,3 v5.67 l-6,-3 Z" fill="#20853f"/>
+<path d="M703,166.33 l6,-3 v5.67 l-6,3 Z" fill="#176b33"/>
+<path d="M697,167.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M697,166.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M697,165.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M697,164.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M697,163.33 l6,-3 l6,3 l-6,3 Z" fill="#30a14e" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="703" cy="163.33" rx="2.1" ry="1" fill="#20853f" opacity=".55"/>
+</g>
+<g><title>2025-12-24: 0 commits</title>
+<path d="M40,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M46,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M40,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2025-12-31: 0 commits</title>
+<path d="M53,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M59,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M53,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-01-07: 0 commits</title>
+<path d="M66,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M72,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M66,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-01-14: 0 commits</title>
+<path d="M79,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M85,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M79,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-01-21: 0 commits</title>
+<path d="M92,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M98,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M92,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-01-28: 0 commits</title>
+<path d="M105,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M111,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M105,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-02-04: 3 commits</title>
+<path d="M118,172.60 l6,3 v3.40 l-6,-3 Z" fill="#279c4a"/>
+<path d="M124,175.60 l6,-3 v3.40 l-6,3 Z" fill="#1e7f3d"/>
+<path d="M118,174.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M118,173.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M118,172.60 l6,-3 l6,3 l-6,3 Z" fill="#40c463" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="124" cy="172.60" rx="2.1" ry="1" fill="#279c4a" opacity=".55"/>
+</g>
+<g><title>2026-02-11: 35 commits</title>
+<path d="M131,136.33 l6,3 v39.67 l-6,-3 Z" fill="#195b30"/>
+<path d="M137,139.33 l6,-3 v39.67 l-6,3 Z" fill="#104a25"/>
+<path d="M131,174.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M131,173.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M131,172.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M131,171.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M131,170.33 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M131,169.20 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M131,168.07 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M131,166.93 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M131,165.80 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M131,164.67 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M131,163.53 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M131,162.40 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M131,161.27 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M131,160.13 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M131,159.00 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M131,157.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M131,156.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M131,155.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M131,154.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M131,153.33 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M131,152.20 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M131,151.07 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M131,149.93 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M131,148.80 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M131,147.67 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M131,146.53 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M131,145.40 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M131,144.27 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M131,143.13 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M131,142.00 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M131,140.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M131,139.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M131,138.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M131,137.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M131,136.33 l6,-3 l6,3 l-6,3 Z" fill="#216e39" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="137" cy="136.33" rx="2.1" ry="1" fill="#195b30" opacity=".55"/>
+</g>
+<g><title>2026-02-18: 2 commits</title>
+<path d="M144,173.73 l6,3 v2.27 l-6,-3 Z" fill="#279c4a"/>
+<path d="M150,176.73 l6,-3 v2.27 l-6,3 Z" fill="#1e7f3d"/>
+<path d="M144,174.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M144,173.73 l6,-3 l6,3 l-6,3 Z" fill="#40c463" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="150" cy="173.73" rx="2.1" ry="1" fill="#279c4a" opacity=".55"/>
+</g>
+<g><title>2026-02-25: 1 commits</title>
+<path d="M157,174.87 l6,3 v1.13 l-6,-3 Z" fill="#58b86c"/>
+<path d="M163,177.87 l6,-3 v1.13 l-6,3 Z" fill="#399a53"/>
+<path d="M157,174.87 l6,-3 l6,3 l-6,3 Z" fill="#9be9a8" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="163" cy="174.87" rx="2.1" ry="1" fill="#58b86c" opacity=".55"/>
+</g>
+<g><title>2026-03-04: 0 commits</title>
+<path d="M170,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M176,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M170,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-03-11: 0 commits</title>
+<path d="M183,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M189,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M183,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-03-18: 0 commits</title>
+<path d="M196,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M202,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M196,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-03-25: 1 commits</title>
+<path d="M209,174.87 l6,3 v1.13 l-6,-3 Z" fill="#58b86c"/>
+<path d="M215,177.87 l6,-3 v1.13 l-6,3 Z" fill="#399a53"/>
+<path d="M209,174.87 l6,-3 l6,3 l-6,3 Z" fill="#9be9a8" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="215" cy="174.87" rx="2.1" ry="1" fill="#58b86c" opacity=".55"/>
+</g>
+<g><title>2026-04-01: 1 commits</title>
+<path d="M222,174.87 l6,3 v1.13 l-6,-3 Z" fill="#58b86c"/>
+<path d="M228,177.87 l6,-3 v1.13 l-6,3 Z" fill="#399a53"/>
+<path d="M222,174.87 l6,-3 l6,3 l-6,3 Z" fill="#9be9a8" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="228" cy="174.87" rx="2.1" ry="1" fill="#58b86c" opacity=".55"/>
+</g>
+<g><title>2026-04-08: 2 commits</title>
+<path d="M235,173.73 l6,3 v2.27 l-6,-3 Z" fill="#279c4a"/>
+<path d="M241,176.73 l6,-3 v2.27 l-6,3 Z" fill="#1e7f3d"/>
+<path d="M235,174.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M235,173.73 l6,-3 l6,3 l-6,3 Z" fill="#40c463" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="241" cy="173.73" rx="2.1" ry="1" fill="#279c4a" opacity=".55"/>
+</g>
+<g><title>2026-04-15: 2 commits</title>
+<path d="M248,173.73 l6,3 v2.27 l-6,-3 Z" fill="#279c4a"/>
+<path d="M254,176.73 l6,-3 v2.27 l-6,3 Z" fill="#1e7f3d"/>
+<path d="M248,174.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M248,173.73 l6,-3 l6,3 l-6,3 Z" fill="#40c463" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="254" cy="173.73" rx="2.1" ry="1" fill="#279c4a" opacity=".55"/>
+</g>
+<g><title>2026-04-22: 0 commits</title>
+<path d="M261,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M267,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M261,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-04-29: 0 commits</title>
+<path d="M274,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M280,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M274,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-05-06: 0 commits</title>
+<path d="M287,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M293,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M287,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-05-13: 0 commits</title>
+<path d="M300,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M306,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M300,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-05-20: 0 commits</title>
+<path d="M313,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M319,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M313,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-05-27: 0 commits</title>
+<path d="M326,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M332,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M326,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-06-03: 0 commits</title>
+<path d="M339,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M345,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M339,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-06-10: 0 commits</title>
+<path d="M352,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M358,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M352,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-06-17: 0 commits</title>
+<path d="M365,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M371,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M365,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-06-24: 8 commits</title>
+<path d="M378,166.93 l6,3 v9.07 l-6,-3 Z" fill="#195b30"/>
+<path d="M384,169.93 l6,-3 v9.07 l-6,3 Z" fill="#104a25"/>
+<path d="M378,174.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M378,173.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M378,172.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M378,171.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M378,170.33 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M378,169.20 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M378,168.07 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M378,166.93 l6,-3 l6,3 l-6,3 Z" fill="#216e39" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="384" cy="166.93" rx="2.1" ry="1" fill="#195b30" opacity=".55"/>
+</g>
+<g><title>2026-07-01: 0 commits</title>
+<path d="M391,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M397,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M391,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-07-08: 0 commits</title>
+<path d="M404,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M410,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M404,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-07-15: 0 commits</title>
+<path d="M417,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M423,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M417,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-07-22: 0 commits</title>
+<path d="M430,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M436,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M430,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-07-29: 0 commits</title>
+<path d="M443,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M449,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M443,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-08-05: 0 commits</title>
+<path d="M456,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M462,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M456,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-08-12: 0 commits</title>
+<path d="M469,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M475,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M469,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-08-19: 0 commits</title>
+<path d="M482,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M488,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M482,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-08-26: 0 commits</title>
+<path d="M495,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M501,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M495,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-09-02: 0 commits</title>
+<path d="M508,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M514,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M508,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-09-09: 0 commits</title>
+<path d="M521,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M527,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M521,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-09-16: 0 commits</title>
+<path d="M534,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M540,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M534,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-09-23: 0 commits</title>
+<path d="M547,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M553,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M547,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-09-30: 6 commits</title>
+<path d="M560,169.20 l6,3 v6.80 l-6,-3 Z" fill="#20853f"/>
+<path d="M566,172.20 l6,-3 v6.80 l-6,3 Z" fill="#176b33"/>
+<path d="M560,174.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M560,173.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M560,172.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M560,171.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M560,170.33 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M560,169.20 l6,-3 l6,3 l-6,3 Z" fill="#30a14e" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="566" cy="169.20" rx="2.1" ry="1" fill="#20853f" opacity=".55"/>
+</g>
+<g><title>2026-10-07: 2 commits</title>
+<path d="M573,173.73 l6,3 v2.27 l-6,-3 Z" fill="#279c4a"/>
+<path d="M579,176.73 l6,-3 v2.27 l-6,3 Z" fill="#1e7f3d"/>
+<path d="M573,174.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M573,173.73 l6,-3 l6,3 l-6,3 Z" fill="#40c463" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="579" cy="173.73" rx="2.1" ry="1" fill="#279c4a" opacity=".55"/>
+</g>
+<g><title>2026-10-14: 0 commits</title>
+<path d="M586,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M592,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M586,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-10-21: 25 commits</title>
+<path d="M599,147.67 l6,3 v28.33 l-6,-3 Z" fill="#195b30"/>
+<path d="M605,150.67 l6,-3 v28.33 l-6,3 Z" fill="#104a25"/>
+<path d="M599,174.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M599,173.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M599,172.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M599,171.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M599,170.33 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M599,169.20 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M599,168.07 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M599,166.93 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M599,165.80 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M599,164.67 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M599,163.53 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M599,162.40 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M599,161.27 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M599,160.13 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M599,159.00 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M599,157.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M599,156.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M599,155.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M599,154.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M599,153.33 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M599,152.20 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M599,151.07 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M599,149.93 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M599,148.80 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M599,147.67 l6,-3 l6,3 l-6,3 Z" fill="#216e39" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="605" cy="147.67" rx="2.1" ry="1" fill="#195b30" opacity=".55"/>
+</g>
+<g><title>2026-10-28: 17 commits</title>
+<path d="M612,156.73 l6,3 v19.27 l-6,-3 Z" fill="#195b30"/>
+<path d="M618,159.73 l6,-3 v19.27 l-6,3 Z" fill="#104a25"/>
+<path d="M612,174.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M612,173.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M612,172.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M612,171.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M612,170.33 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M612,169.20 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M612,168.07 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M612,166.93 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M612,165.80 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M612,164.67 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M612,163.53 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M612,162.40 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M612,161.27 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M612,160.13 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M612,159.00 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M612,157.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M612,156.73 l6,-3 l6,3 l-6,3 Z" fill="#216e39" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="618" cy="156.73" rx="2.1" ry="1" fill="#195b30" opacity=".55"/>
+</g>
+<g><title>2026-11-04: 0 commits</title>
+<path d="M625,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M631,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M625,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-11-11: 0 commits</title>
+<path d="M638,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M644,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M638,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-11-18: 0 commits</title>
+<path d="M651,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M657,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M651,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-11-25: 75 commits</title>
+<path d="M664,91.00 l6,3 v85.00 l-6,-3 Z" fill="#195b30"/>
+<path d="M670,94.00 l6,-3 v85.00 l-6,3 Z" fill="#104a25"/>
+<path d="M664,174.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,173.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,172.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,171.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,170.33 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,169.20 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,168.07 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,166.93 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,165.80 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,164.67 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,163.53 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,162.40 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,161.27 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,160.13 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,159.00 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,157.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,156.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,155.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,154.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,153.33 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,152.20 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,151.07 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,149.93 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,148.80 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,147.67 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,146.53 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,145.40 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,144.27 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,143.13 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,142.00 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,140.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,139.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,138.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,137.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,136.33 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,135.20 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,134.07 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,132.93 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,131.80 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,130.67 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,129.53 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,128.40 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,127.27 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,126.13 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,125.00 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,123.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,122.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,121.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,120.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,119.33 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,118.20 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,117.07 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,115.93 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,114.80 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,113.67 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,112.53 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,111.40 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,110.27 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,109.13 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,108.00 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,106.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,105.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,104.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,103.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,102.33 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,101.20 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,100.07 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,98.93 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,97.80 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,96.67 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,95.53 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,94.40 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,93.27 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,92.13 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M664,91.00 l6,-3 l6,3 l-6,3 Z" fill="#216e39" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="670" cy="91.00" rx="2.1" ry="1" fill="#195b30" opacity=".55"/>
+</g>
+<g><title>2026-12-02: 0 commits</title>
+<path d="M677,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M683,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M677,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-12-09: 0 commits</title>
+<path d="M690,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M696,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M690,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-12-16: 0 commits</title>
+<path d="M703,176.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M709,179.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M703,176.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2025-12-25: 0 commits</title>
+<path d="M46,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M52,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M46,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-01-01: 0 commits</title>
+<path d="M59,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M65,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M59,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-01-08: 0 commits</title>
+<path d="M72,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M78,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M72,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-01-15: 0 commits</title>
+<path d="M85,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M91,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M85,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-01-22: 0 commits</title>
+<path d="M98,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M104,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M98,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-01-29: 3 commits</title>
+<path d="M111,179.60 l6,3 v3.40 l-6,-3 Z" fill="#279c4a"/>
+<path d="M117,182.60 l6,-3 v3.40 l-6,3 Z" fill="#1e7f3d"/>
+<path d="M111,181.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M111,180.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M111,179.60 l6,-3 l6,3 l-6,3 Z" fill="#40c463" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="117" cy="179.60" rx="2.1" ry="1" fill="#279c4a" opacity=".55"/>
+</g>
+<g><title>2026-02-05: 0 commits</title>
+<path d="M124,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M130,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M124,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-02-12: 8 commits</title>
+<path d="M137,173.93 l6,3 v9.07 l-6,-3 Z" fill="#195b30"/>
+<path d="M143,176.93 l6,-3 v9.07 l-6,3 Z" fill="#104a25"/>
+<path d="M137,181.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M137,180.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M137,179.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M137,178.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M137,177.33 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M137,176.20 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M137,175.07 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M137,173.93 l6,-3 l6,3 l-6,3 Z" fill="#216e39" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="143" cy="173.93" rx="2.1" ry="1" fill="#195b30" opacity=".55"/>
+</g>
+<g><title>2026-02-19: 6 commits</title>
+<path d="M150,176.20 l6,3 v6.80 l-6,-3 Z" fill="#20853f"/>
+<path d="M156,179.20 l6,-3 v6.80 l-6,3 Z" fill="#176b33"/>
+<path d="M150,181.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M150,180.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M150,179.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M150,178.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M150,177.33 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M150,176.20 l6,-3 l6,3 l-6,3 Z" fill="#30a14e" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="156" cy="176.20" rx="2.1" ry="1" fill="#20853f" opacity=".55"/>
+</g>
+<g><title>2026-02-26: 0 commits</title>
+<path d="M163,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M169,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M163,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-03-05: 0 commits</title>
+<path d="M176,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M182,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M176,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-03-12: 0 commits</title>
+<path d="M189,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M195,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M189,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-03-19: 0 commits</title>
+<path d="M202,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M208,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M202,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-03-26: 2 commits</title>
+<path d="M215,180.73 l6,3 v2.27 l-6,-3 Z" fill="#279c4a"/>
+<path d="M221,183.73 l6,-3 v2.27 l-6,3 Z" fill="#1e7f3d"/>
+<path d="M215,181.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M215,180.73 l6,-3 l6,3 l-6,3 Z" fill="#40c463" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="221" cy="180.73" rx="2.1" ry="1" fill="#279c4a" opacity=".55"/>
+</g>
+<g><title>2026-04-02: 0 commits</title>
+<path d="M228,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M234,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M228,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-04-09: 7 commits</title>
+<path d="M241,175.07 l6,3 v7.93 l-6,-3 Z" fill="#195b30"/>
+<path d="M247,178.07 l6,-3 v7.93 l-6,3 Z" fill="#104a25"/>
+<path d="M241,181.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M241,180.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M241,179.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M241,178.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M241,177.33 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M241,176.20 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M241,175.07 l6,-3 l6,3 l-6,3 Z" fill="#216e39" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="247" cy="175.07" rx="2.1" ry="1" fill="#195b30" opacity=".55"/>
+</g>
+<g><title>2026-04-16: 0 commits</title>
+<path d="M254,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M260,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M254,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-04-23: 0 commits</title>
+<path d="M267,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M273,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M267,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-04-30: 0 commits</title>
+<path d="M280,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M286,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M280,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-05-07: 0 commits</title>
+<path d="M293,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M299,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M293,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-05-14: 0 commits</title>
+<path d="M306,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M312,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M306,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-05-21: 0 commits</title>
+<path d="M319,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M325,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M319,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-05-28: 0 commits</title>
+<path d="M332,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M338,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M332,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-06-04: 2 commits</title>
+<path d="M345,180.73 l6,3 v2.27 l-6,-3 Z" fill="#279c4a"/>
+<path d="M351,183.73 l6,-3 v2.27 l-6,3 Z" fill="#1e7f3d"/>
+<path d="M345,181.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M345,180.73 l6,-3 l6,3 l-6,3 Z" fill="#40c463" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="351" cy="180.73" rx="2.1" ry="1" fill="#279c4a" opacity=".55"/>
+</g>
+<g><title>2026-06-11: 0 commits</title>
+<path d="M358,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M364,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M358,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-06-18: 0 commits</title>
+<path d="M371,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M377,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M371,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-06-25: 0 commits</title>
+<path d="M384,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M390,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M384,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-07-02: 0 commits</title>
+<path d="M397,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M403,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M397,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-07-09: 0 commits</title>
+<path d="M410,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M416,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M410,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-07-16: 0 commits</title>
+<path d="M423,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M429,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M423,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-07-23: 0 commits</title>
+<path d="M436,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M442,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M436,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-07-30: 0 commits</title>
+<path d="M449,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M455,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M449,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-08-06: 0 commits</title>
+<path d="M462,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M468,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M462,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-08-13: 0 commits</title>
+<path d="M475,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M481,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M475,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-08-20: 0 commits</title>
+<path d="M488,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M494,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M488,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-08-27: 0 commits</title>
+<path d="M501,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M507,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M501,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-09-03: 0 commits</title>
+<path d="M514,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M520,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M514,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-09-10: 0 commits</title>
+<path d="M527,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M533,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M527,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-09-17: 0 commits</title>
+<path d="M540,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M546,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M540,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-09-24: 6 commits</title>
+<path d="M553,176.20 l6,3 v6.80 l-6,-3 Z" fill="#20853f"/>
+<path d="M559,179.20 l6,-3 v6.80 l-6,3 Z" fill="#176b33"/>
+<path d="M553,181.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M553,180.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M553,179.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M553,178.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M553,177.33 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M553,176.20 l6,-3 l6,3 l-6,3 Z" fill="#30a14e" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="559" cy="176.20" rx="2.1" ry="1" fill="#20853f" opacity=".55"/>
+</g>
+<g><title>2026-10-01: 14 commits</title>
+<path d="M566,167.13 l6,3 v15.87 l-6,-3 Z" fill="#195b30"/>
+<path d="M572,170.13 l6,-3 v15.87 l-6,3 Z" fill="#104a25"/>
+<path d="M566,181.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M566,180.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M566,179.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M566,178.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M566,177.33 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M566,176.20 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M566,175.07 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M566,173.93 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M566,172.80 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M566,171.67 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M566,170.53 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M566,169.40 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M566,168.27 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M566,167.13 l6,-3 l6,3 l-6,3 Z" fill="#216e39" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="572" cy="167.13" rx="2.1" ry="1" fill="#195b30" opacity=".55"/>
+</g>
+<g><title>2026-10-08: 0 commits</title>
+<path d="M579,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M585,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M579,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-10-15: 0 commits</title>
+<path d="M592,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M598,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M592,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-10-22: 2 commits</title>
+<path d="M605,180.73 l6,3 v2.27 l-6,-3 Z" fill="#279c4a"/>
+<path d="M611,183.73 l6,-3 v2.27 l-6,3 Z" fill="#1e7f3d"/>
+<path d="M605,181.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M605,180.73 l6,-3 l6,3 l-6,3 Z" fill="#40c463" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="611" cy="180.73" rx="2.1" ry="1" fill="#279c4a" opacity=".55"/>
+</g>
+<g><title>2026-10-29: 12 commits</title>
+<path d="M618,169.40 l6,3 v13.60 l-6,-3 Z" fill="#195b30"/>
+<path d="M624,172.40 l6,-3 v13.60 l-6,3 Z" fill="#104a25"/>
+<path d="M618,181.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M618,180.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M618,179.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M618,178.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M618,177.33 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M618,176.20 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M618,175.07 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M618,173.93 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M618,172.80 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M618,171.67 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M618,170.53 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M618,169.40 l6,-3 l6,3 l-6,3 Z" fill="#216e39" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="624" cy="169.40" rx="2.1" ry="1" fill="#195b30" opacity=".55"/>
+</g>
+<g><title>2026-11-05: 0 commits</title>
+<path d="M631,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M637,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M631,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-11-12: 0 commits</title>
+<path d="M644,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M650,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M644,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-11-19: 0 commits</title>
+<path d="M657,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M663,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M657,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-11-26: 7 commits</title>
+<path d="M670,175.07 l6,3 v7.93 l-6,-3 Z" fill="#195b30"/>
+<path d="M676,178.07 l6,-3 v7.93 l-6,3 Z" fill="#104a25"/>
+<path d="M670,181.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M670,180.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M670,179.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M670,178.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M670,177.33 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M670,176.20 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M670,175.07 l6,-3 l6,3 l-6,3 Z" fill="#216e39" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="676" cy="175.07" rx="2.1" ry="1" fill="#195b30" opacity=".55"/>
+</g>
+<g><title>2026-12-03: 0 commits</title>
+<path d="M683,183.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M689,186.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M683,183.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-12-10: 2 commits</title>
+<path d="M696,180.73 l6,3 v2.27 l-6,-3 Z" fill="#279c4a"/>
+<path d="M702,183.73 l6,-3 v2.27 l-6,3 Z" fill="#1e7f3d"/>
+<path d="M696,181.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M696,180.73 l6,-3 l6,3 l-6,3 Z" fill="#40c463" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="702" cy="180.73" rx="2.1" ry="1" fill="#279c4a" opacity=".55"/>
+</g>
+<g><title>2026-12-17: 3 commits</title>
+<path d="M709,179.60 l6,3 v3.40 l-6,-3 Z" fill="#279c4a"/>
+<path d="M715,182.60 l6,-3 v3.40 l-6,3 Z" fill="#1e7f3d"/>
+<path d="M709,181.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M709,180.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M709,179.60 l6,-3 l6,3 l-6,3 Z" fill="#40c463" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="715" cy="179.60" rx="2.1" ry="1" fill="#279c4a" opacity=".55"/>
+</g>
+<g><title>2025-12-26: 0 commits</title>
+<path d="M52,190.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M58,193.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M52,190.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-01-02: 0 commits</title>
+<path d="M65,190.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M71,193.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M65,190.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-01-09: 0 commits</title>
+<path d="M78,190.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M84,193.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M78,190.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-01-16: 0 commits</title>
+<path d="M91,190.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M97,193.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M91,190.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-01-23: 1 commits</title>
+<path d="M104,188.87 l6,3 v1.13 l-6,-3 Z" fill="#58b86c"/>
+<path d="M110,191.87 l6,-3 v1.13 l-6,3 Z" fill="#399a53"/>
+<path d="M104,188.87 l6,-3 l6,3 l-6,3 Z" fill="#9be9a8" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="110" cy="188.87" rx="2.1" ry="1" fill="#58b86c" opacity=".55"/>
+</g>
+<g><title>2026-01-30: 2 commits</title>
+<path d="M117,187.73 l6,3 v2.27 l-6,-3 Z" fill="#279c4a"/>
+<path d="M123,190.73 l6,-3 v2.27 l-6,3 Z" fill="#1e7f3d"/>
+<path d="M117,188.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M117,187.73 l6,-3 l6,3 l-6,3 Z" fill="#40c463" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="123" cy="187.73" rx="2.1" ry="1" fill="#279c4a" opacity=".55"/>
+</g>
+<g><title>2026-02-06: 5 commits</title>
+<path d="M130,184.33 l6,3 v5.67 l-6,-3 Z" fill="#20853f"/>
+<path d="M136,187.33 l6,-3 v5.67 l-6,3 Z" fill="#176b33"/>
+<path d="M130,188.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M130,187.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M130,186.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M130,185.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M130,184.33 l6,-3 l6,3 l-6,3 Z" fill="#30a14e" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="136" cy="184.33" rx="2.1" ry="1" fill="#20853f" opacity=".55"/>
+</g>
+<g><title>2026-02-13: 5 commits</title>
+<path d="M143,184.33 l6,3 v5.67 l-6,-3 Z" fill="#20853f"/>
+<path d="M149,187.33 l6,-3 v5.67 l-6,3 Z" fill="#176b33"/>
+<path d="M143,188.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M143,187.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M143,186.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M143,185.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M143,184.33 l6,-3 l6,3 l-6,3 Z" fill="#30a14e" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="149" cy="184.33" rx="2.1" ry="1" fill="#20853f" opacity=".55"/>
+</g>
+<g><title>2026-02-20: 21 commits</title>
+<path d="M156,166.20 l6,3 v23.80 l-6,-3 Z" fill="#195b30"/>
+<path d="M162,169.20 l6,-3 v23.80 l-6,3 Z" fill="#104a25"/>
+<path d="M156,188.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M156,187.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M156,186.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M156,185.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M156,184.33 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M156,183.20 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M156,182.07 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M156,180.93 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M156,179.80 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M156,178.67 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M156,177.53 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M156,176.40 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M156,175.27 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M156,174.13 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M156,173.00 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M156,171.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M156,170.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M156,169.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M156,168.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M156,167.33 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M156,166.20 l6,-3 l6,3 l-6,3 Z" fill="#216e39" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="162" cy="166.20" rx="2.1" ry="1" fill="#195b30" opacity=".55"/>
+</g>
+<g><title>2026-02-27: 0 commits</title>
+<path d="M169,190.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M175,193.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M169,190.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-03-06: 0 commits</title>
+<path d="M182,190.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M188,193.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M182,190.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-03-13: 0 commits</title>
+<path d="M195,190.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M201,193.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M195,190.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-03-20: 0 commits</title>
+<path d="M208,190.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M214,193.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M208,190.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-03-27: 0 commits</title>
+<path d="M221,190.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M227,193.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M221,190.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-04-03: 4 commits</title>
+<path d="M234,185.47 l6,3 v4.53 l-6,-3 Z" fill="#20853f"/>
+<path d="M240,188.47 l6,-3 v4.53 l-6,3 Z" fill="#176b33"/>
+<path d="M234,188.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M234,187.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M234,186.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M234,185.47 l6,-3 l6,3 l-6,3 Z" fill="#30a14e" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="240" cy="185.47" rx="2.1" ry="1" fill="#20853f" opacity=".55"/>
+</g>
+<g><title>2026-04-10: 0 commits</title>
+<path d="M247,190.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M253,193.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M247,190.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-04-17: 0 commits</title>
+<path d="M260,190.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M266,193.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M260,190.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-04-24: 0 commits</title>
+<path d="M273,190.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M279,193.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M273,190.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-05-01: 1 commits</title>
+<path d="M286,188.87 l6,3 v1.13 l-6,-3 Z" fill="#58b86c"/>
+<path d="M292,191.87 l6,-3 v1.13 l-6,3 Z" fill="#399a53"/>
+<path d="M286,188.87 l6,-3 l6,3 l-6,3 Z" fill="#9be9a8" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="292" cy="188.87" rx="2.1" ry="1" fill="#58b86c" opacity=".55"/>
+</g>
+<g><title>2026-05-08: 0 commits</title>
+<path d="M299,190.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M305,193.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M299,190.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-05-15: 0 commits</title>
+<path d="M312,190.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M318,193.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M312,190.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-05-22: 1 commits</title>
+<path d="M325,188.87 l6,3 v1.13 l-6,-3 Z" fill="#58b86c"/>
+<path d="M331,191.87 l6,-3 v1.13 l-6,3 Z" fill="#399a53"/>
+<path d="M325,188.87 l6,-3 l6,3 l-6,3 Z" fill="#9be9a8" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="331" cy="188.87" rx="2.1" ry="1" fill="#58b86c" opacity=".55"/>
+</g>
+<g><title>2026-05-29: 0 commits</title>
+<path d="M338,190.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M344,193.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M338,190.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-06-05: 0 commits</title>
+<path d="M351,190.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M357,193.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M351,190.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-06-12: 1 commits</title>
+<path d="M364,188.87 l6,3 v1.13 l-6,-3 Z" fill="#58b86c"/>
+<path d="M370,191.87 l6,-3 v1.13 l-6,3 Z" fill="#399a53"/>
+<path d="M364,188.87 l6,-3 l6,3 l-6,3 Z" fill="#9be9a8" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="370" cy="188.87" rx="2.1" ry="1" fill="#58b86c" opacity=".55"/>
+</g>
+<g><title>2026-06-19: 0 commits</title>
+<path d="M377,190.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M383,193.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M377,190.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-06-26: 1 commits</title>
+<path d="M390,188.87 l6,3 v1.13 l-6,-3 Z" fill="#58b86c"/>
+<path d="M396,191.87 l6,-3 v1.13 l-6,3 Z" fill="#399a53"/>
+<path d="M390,188.87 l6,-3 l6,3 l-6,3 Z" fill="#9be9a8" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="396" cy="188.87" rx="2.1" ry="1" fill="#58b86c" opacity=".55"/>
+</g>
+<g><title>2026-07-03: 0 commits</title>
+<path d="M403,190.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M409,193.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M403,190.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-07-10: 0 commits</title>
+<path d="M416,190.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M422,193.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M416,190.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-07-17: 0 commits</title>
+<path d="M429,190.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M435,193.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M429,190.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-07-24: 0 commits</title>
+<path d="M442,190.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M448,193.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M442,190.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-07-31: 0 commits</title>
+<path d="M455,190.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M461,193.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M455,190.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-08-07: 0 commits</title>
+<path d="M468,190.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M474,193.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M468,190.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-08-14: 0 commits</title>
+<path d="M481,190.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M487,193.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M481,190.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-08-21: 0 commits</title>
+<path d="M494,190.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M500,193.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M494,190.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-08-28: 0 commits</title>
+<path d="M507,190.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M513,193.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M507,190.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-09-04: 0 commits</title>
+<path d="M520,190.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M526,193.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M520,190.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-09-11: 0 commits</title>
+<path d="M533,190.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M539,193.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M533,190.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-09-18: 0 commits</title>
+<path d="M546,190.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M552,193.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M546,190.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-09-25: 4 commits</title>
+<path d="M559,185.47 l6,3 v4.53 l-6,-3 Z" fill="#20853f"/>
+<path d="M565,188.47 l6,-3 v4.53 l-6,3 Z" fill="#176b33"/>
+<path d="M559,188.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M559,187.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M559,186.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M559,185.47 l6,-3 l6,3 l-6,3 Z" fill="#30a14e" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="565" cy="185.47" rx="2.1" ry="1" fill="#20853f" opacity=".55"/>
+</g>
+<g><title>2026-10-02: 4 commits</title>
+<path d="M572,185.47 l6,3 v4.53 l-6,-3 Z" fill="#20853f"/>
+<path d="M578,188.47 l6,-3 v4.53 l-6,3 Z" fill="#176b33"/>
+<path d="M572,188.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M572,187.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M572,186.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M572,185.47 l6,-3 l6,3 l-6,3 Z" fill="#30a14e" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="578" cy="185.47" rx="2.1" ry="1" fill="#20853f" opacity=".55"/>
+</g>
+<g><title>2026-10-09: 0 commits</title>
+<path d="M585,190.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M591,193.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M585,190.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-10-16: 3 commits</title>
+<path d="M598,186.60 l6,3 v3.40 l-6,-3 Z" fill="#279c4a"/>
+<path d="M604,189.60 l6,-3 v3.40 l-6,3 Z" fill="#1e7f3d"/>
+<path d="M598,188.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M598,187.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M598,186.60 l6,-3 l6,3 l-6,3 Z" fill="#40c463" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="604" cy="186.60" rx="2.1" ry="1" fill="#279c4a" opacity=".55"/>
+</g>
+<g><title>2026-10-23: 13 commits</title>
+<path d="M611,175.27 l6,3 v14.73 l-6,-3 Z" fill="#195b30"/>
+<path d="M617,178.27 l6,-3 v14.73 l-6,3 Z" fill="#104a25"/>
+<path d="M611,188.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M611,187.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M611,186.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M611,185.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M611,184.33 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M611,183.20 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M611,182.07 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M611,180.93 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M611,179.80 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M611,178.67 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M611,177.53 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M611,176.40 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M611,175.27 l6,-3 l6,3 l-6,3 Z" fill="#216e39" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="617" cy="175.27" rx="2.1" ry="1" fill="#195b30" opacity=".55"/>
+</g>
+<g><title>2026-10-30: 4 commits</title>
+<path d="M624,185.47 l6,3 v4.53 l-6,-3 Z" fill="#20853f"/>
+<path d="M630,188.47 l6,-3 v4.53 l-6,3 Z" fill="#176b33"/>
+<path d="M624,188.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M624,187.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M624,186.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M624,185.47 l6,-3 l6,3 l-6,3 Z" fill="#30a14e" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="630" cy="185.47" rx="2.1" ry="1" fill="#20853f" opacity=".55"/>
+</g>
+<g><title>2026-11-06: 0 commits</title>
+<path d="M637,190.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M643,193.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M637,190.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-11-13: 0 commits</title>
+<path d="M650,190.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M656,193.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M650,190.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-11-20: 0 commits</title>
+<path d="M663,190.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M669,193.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M663,190.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-11-27: 0 commits</title>
+<path d="M676,190.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M682,193.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M676,190.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-12-04: 0 commits</title>
+<path d="M689,190.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M695,193.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M689,190.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-12-11: 0 commits</title>
+<path d="M702,190.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M708,193.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M702,190.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-12-18: 0 commits</title>
+<path d="M715,190.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M721,193.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M715,190.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2025-12-27: 0 commits</title>
+<path d="M58,197.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M64,200.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M58,197.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-01-03: 0 commits</title>
+<path d="M71,197.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M77,200.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M71,197.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-01-10: 0 commits</title>
+<path d="M84,197.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M90,200.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M84,197.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-01-17: 0 commits</title>
+<path d="M97,197.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M103,200.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M97,197.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-01-24: 4 commits</title>
+<path d="M110,192.47 l6,3 v4.53 l-6,-3 Z" fill="#20853f"/>
+<path d="M116,195.47 l6,-3 v4.53 l-6,3 Z" fill="#176b33"/>
+<path d="M110,195.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M110,194.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M110,193.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M110,192.47 l6,-3 l6,3 l-6,3 Z" fill="#30a14e" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="116" cy="192.47" rx="2.1" ry="1" fill="#20853f" opacity=".55"/>
+</g>
+<g><title>2026-01-31: 0 commits</title>
+<path d="M123,197.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M129,200.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M123,197.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-02-07: 0 commits</title>
+<path d="M136,197.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M142,200.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M136,197.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-02-14: 1 commits</title>
+<path d="M149,195.87 l6,3 v1.13 l-6,-3 Z" fill="#58b86c"/>
+<path d="M155,198.87 l6,-3 v1.13 l-6,3 Z" fill="#399a53"/>
+<path d="M149,195.87 l6,-3 l6,3 l-6,3 Z" fill="#9be9a8" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="155" cy="195.87" rx="2.1" ry="1" fill="#58b86c" opacity=".55"/>
+</g>
+<g><title>2026-02-21: 6 commits</title>
+<path d="M162,190.20 l6,3 v6.80 l-6,-3 Z" fill="#20853f"/>
+<path d="M168,193.20 l6,-3 v6.80 l-6,3 Z" fill="#176b33"/>
+<path d="M162,195.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M162,194.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M162,193.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M162,192.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M162,191.33 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M162,190.20 l6,-3 l6,3 l-6,3 Z" fill="#30a14e" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="168" cy="190.20" rx="2.1" ry="1" fill="#20853f" opacity=".55"/>
+</g>
+<g><title>2026-02-28: 2 commits</title>
+<path d="M175,194.73 l6,3 v2.27 l-6,-3 Z" fill="#279c4a"/>
+<path d="M181,197.73 l6,-3 v2.27 l-6,3 Z" fill="#1e7f3d"/>
+<path d="M175,195.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M175,194.73 l6,-3 l6,3 l-6,3 Z" fill="#40c463" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="181" cy="194.73" rx="2.1" ry="1" fill="#279c4a" opacity=".55"/>
+</g>
+<g><title>2026-03-07: 0 commits</title>
+<path d="M188,197.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M194,200.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M188,197.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-03-14: 1 commits</title>
+<path d="M201,195.87 l6,3 v1.13 l-6,-3 Z" fill="#58b86c"/>
+<path d="M207,198.87 l6,-3 v1.13 l-6,3 Z" fill="#399a53"/>
+<path d="M201,195.87 l6,-3 l6,3 l-6,3 Z" fill="#9be9a8" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="207" cy="195.87" rx="2.1" ry="1" fill="#58b86c" opacity=".55"/>
+</g>
+<g><title>2026-03-21: 0 commits</title>
+<path d="M214,197.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M220,200.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M214,197.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-03-28: 5 commits</title>
+<path d="M227,191.33 l6,3 v5.67 l-6,-3 Z" fill="#20853f"/>
+<path d="M233,194.33 l6,-3 v5.67 l-6,3 Z" fill="#176b33"/>
+<path d="M227,195.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M227,194.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M227,193.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M227,192.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M227,191.33 l6,-3 l6,3 l-6,3 Z" fill="#30a14e" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="233" cy="191.33" rx="2.1" ry="1" fill="#20853f" opacity=".55"/>
+</g>
+<g><title>2026-04-04: 1 commits</title>
+<path d="M240,195.87 l6,3 v1.13 l-6,-3 Z" fill="#58b86c"/>
+<path d="M246,198.87 l6,-3 v1.13 l-6,3 Z" fill="#399a53"/>
+<path d="M240,195.87 l6,-3 l6,3 l-6,3 Z" fill="#9be9a8" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="246" cy="195.87" rx="2.1" ry="1" fill="#58b86c" opacity=".55"/>
+</g>
+<g><title>2026-04-11: 8 commits</title>
+<path d="M253,187.93 l6,3 v9.07 l-6,-3 Z" fill="#195b30"/>
+<path d="M259,190.93 l6,-3 v9.07 l-6,3 Z" fill="#104a25"/>
+<path d="M253,195.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M253,194.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M253,193.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M253,192.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M253,191.33 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M253,190.20 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M253,189.07 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M253,187.93 l6,-3 l6,3 l-6,3 Z" fill="#216e39" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="259" cy="187.93" rx="2.1" ry="1" fill="#195b30" opacity=".55"/>
+</g>
+<g><title>2026-04-18: 0 commits</title>
+<path d="M266,197.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M272,200.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M266,197.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-04-25: 0 commits</title>
+<path d="M279,197.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M285,200.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M279,197.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-05-02: 0 commits</title>
+<path d="M292,197.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M298,200.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M292,197.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-05-09: 2 commits</title>
+<path d="M305,194.73 l6,3 v2.27 l-6,-3 Z" fill="#279c4a"/>
+<path d="M311,197.73 l6,-3 v2.27 l-6,3 Z" fill="#1e7f3d"/>
+<path d="M305,195.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M305,194.73 l6,-3 l6,3 l-6,3 Z" fill="#40c463" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="311" cy="194.73" rx="2.1" ry="1" fill="#279c4a" opacity=".55"/>
+</g>
+<g><title>2026-05-16: 5 commits</title>
+<path d="M318,191.33 l6,3 v5.67 l-6,-3 Z" fill="#20853f"/>
+<path d="M324,194.33 l6,-3 v5.67 l-6,3 Z" fill="#176b33"/>
+<path d="M318,195.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M318,194.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M318,193.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M318,192.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M318,191.33 l6,-3 l6,3 l-6,3 Z" fill="#30a14e" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="324" cy="191.33" rx="2.1" ry="1" fill="#20853f" opacity=".55"/>
+</g>
+<g><title>2026-05-23: 1 commits</title>
+<path d="M331,195.87 l6,3 v1.13 l-6,-3 Z" fill="#58b86c"/>
+<path d="M337,198.87 l6,-3 v1.13 l-6,3 Z" fill="#399a53"/>
+<path d="M331,195.87 l6,-3 l6,3 l-6,3 Z" fill="#9be9a8" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="337" cy="195.87" rx="2.1" ry="1" fill="#58b86c" opacity=".55"/>
+</g>
+<g><title>2026-05-30: 0 commits</title>
+<path d="M344,197.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M350,200.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M344,197.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-06-06: 0 commits</title>
+<path d="M357,197.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M363,200.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M357,197.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-06-13: 0 commits</title>
+<path d="M370,197.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M376,200.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M370,197.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-06-20: 0 commits</title>
+<path d="M383,197.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M389,200.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M383,197.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-06-27: 0 commits</title>
+<path d="M396,197.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M402,200.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M396,197.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-07-04: 0 commits</title>
+<path d="M409,197.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M415,200.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M409,197.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-07-11: 0 commits</title>
+<path d="M422,197.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M428,200.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M422,197.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-07-18: 0 commits</title>
+<path d="M435,197.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M441,200.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M435,197.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-07-25: 0 commits</title>
+<path d="M448,197.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M454,200.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M448,197.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-08-01: 0 commits</title>
+<path d="M461,197.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M467,200.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M461,197.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-08-08: 0 commits</title>
+<path d="M474,197.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M480,200.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M474,197.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-08-15: 0 commits</title>
+<path d="M487,197.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M493,200.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M487,197.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-08-22: 2 commits</title>
+<path d="M500,194.73 l6,3 v2.27 l-6,-3 Z" fill="#279c4a"/>
+<path d="M506,197.73 l6,-3 v2.27 l-6,3 Z" fill="#1e7f3d"/>
+<path d="M500,195.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M500,194.73 l6,-3 l6,3 l-6,3 Z" fill="#40c463" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="506" cy="194.73" rx="2.1" ry="1" fill="#279c4a" opacity=".55"/>
+</g>
+<g><title>2026-08-29: 0 commits</title>
+<path d="M513,197.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M519,200.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M513,197.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-09-05: 0 commits</title>
+<path d="M526,197.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M532,200.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M526,197.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-09-12: 0 commits</title>
+<path d="M539,197.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M545,200.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M539,197.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-09-19: 0 commits</title>
+<path d="M552,197.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M558,200.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M552,197.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-09-26: 4 commits</title>
+<path d="M565,192.47 l6,3 v4.53 l-6,-3 Z" fill="#20853f"/>
+<path d="M571,195.47 l6,-3 v4.53 l-6,3 Z" fill="#176b33"/>
+<path d="M565,195.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M565,194.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M565,193.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M565,192.47 l6,-3 l6,3 l-6,3 Z" fill="#30a14e" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="571" cy="192.47" rx="2.1" ry="1" fill="#20853f" opacity=".55"/>
+</g>
+<g><title>2026-10-03: 6 commits</title>
+<path d="M578,190.20 l6,3 v6.80 l-6,-3 Z" fill="#20853f"/>
+<path d="M584,193.20 l6,-3 v6.80 l-6,3 Z" fill="#176b33"/>
+<path d="M578,195.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M578,194.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M578,193.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M578,192.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M578,191.33 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M578,190.20 l6,-3 l6,3 l-6,3 Z" fill="#30a14e" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="584" cy="190.20" rx="2.1" ry="1" fill="#20853f" opacity=".55"/>
+</g>
+<g><title>2026-10-10: 0 commits</title>
+<path d="M591,197.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M597,200.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M591,197.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-10-17: 6 commits</title>
+<path d="M604,190.20 l6,3 v6.80 l-6,-3 Z" fill="#20853f"/>
+<path d="M610,193.20 l6,-3 v6.80 l-6,3 Z" fill="#176b33"/>
+<path d="M604,195.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M604,194.73 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M604,193.60 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M604,192.47 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M604,191.33 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M604,190.20 l6,-3 l6,3 l-6,3 Z" fill="#30a14e" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="610" cy="190.20" rx="2.1" ry="1" fill="#20853f" opacity=".55"/>
+</g>
+<g><title>2026-10-24: 0 commits</title>
+<path d="M617,197.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M623,200.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M617,197.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-10-31: 0 commits</title>
+<path d="M630,197.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M636,200.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M630,197.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-11-07: 0 commits</title>
+<path d="M643,197.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M649,200.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M643,197.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-11-14: 0 commits</title>
+<path d="M656,197.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M662,200.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M656,197.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-11-21: 0 commits</title>
+<path d="M669,197.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M675,200.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M669,197.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-11-28: 0 commits</title>
+<path d="M682,197.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M688,200.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M682,197.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<g><title>2026-12-05: 1 commits</title>
+<path d="M695,195.87 l6,3 v1.13 l-6,-3 Z" fill="#58b86c"/>
+<path d="M701,198.87 l6,-3 v1.13 l-6,3 Z" fill="#399a53"/>
+<path d="M695,195.87 l6,-3 l6,3 l-6,3 Z" fill="#9be9a8" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="701" cy="195.87" rx="2.1" ry="1" fill="#58b86c" opacity=".55"/>
+</g>
+<g><title>2026-12-12: 2 commits</title>
+<path d="M708,194.73 l6,3 v2.27 l-6,-3 Z" fill="#279c4a"/>
+<path d="M714,197.73 l6,-3 v2.27 l-6,3 Z" fill="#1e7f3d"/>
+<path d="M708,195.87 l6,3 l6,-3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".5"/>
+<path d="M708,194.73 l6,-3 l6,3 l-6,3 Z" fill="#40c463" stroke="#ffffff" stroke-width=".5"/>
+<ellipse cx="714" cy="194.73" rx="2.1" ry="1" fill="#279c4a" opacity=".55"/>
+</g>
+<g><title>2026-12-19: 0 commits</title>
+<path d="M721,197.00 l6,3 v0.00 l-6,-3 Z" fill="#d8dee4"/>
+<path d="M727,200.00 l6,-3 v0.00 l-6,3 Z" fill="#c7cfd8"/>
+<path d="M721,197.00 l6,-3 l6,3 l-6,3 Z" fill="#eaeef2" stroke="#ffffff" stroke-width=".5"/>
+</g>
+<text x="22" y="224" font-family="sans-serif" font-size="11" fill="#57606a">2025-12-22 – 2026-12-21 UTC · unique SHAs on accessible branches</text>
 </svg>
