@@ -1,18 +1,13 @@
 name: Generate commit map
 on: workflow_dispatch
-permissions:
-  contents: write
+permissions: { contents: read }
 jobs:
   generate:
-    if: github.ref_type == 'branch'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - name: Render published snapshot
-        run: python .github/scripts/render_3d.py
-      - name: Commit aggregate map
-        run: |
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add assets/commit-map.svg
-            git diff --cached --quiet || (git commit -m "Update commit map" && git push origin HEAD:"$GITHUB_REF_NAME")
+      - { uses: actions/checkout@v4, with: { fetch-depth: 0, persist-credentials: false } }
+      - { name: Extract published snapshot, run: 'git show fa23d61:assets/commit-map.svg > "$RUNNER_TEMP/snapshot.svg"' }
+      - { uses: actions/checkout@v4, with: { repository: yoshi389111/github-profile-3d-contrib, ref: e235d118909be71eb7edb05482a3de4e76156df3, path: upstream, persist-credentials: false } }
+      - { uses: actions/setup-node@v4, with: { node-version: 20 } }
+      - { name: Render GitBlock, run: 'cp .github/scripts/render_gitblock.ts upstream/src/render-snapshot.ts && cd upstream && npm ci --ignore-scripts && npx ts-node --transpile-only src/render-snapshot.ts "$RUNNER_TEMP/snapshot.svg" "$RUNNER_TEMP/commit-map.svg"' }
+      - { uses: actions/upload-artifact@v4, with: { name: gitblock-snapshot, path: '${{ runner.temp }}/commit-map.svg' } }
