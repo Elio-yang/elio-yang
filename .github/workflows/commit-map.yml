@@ -1,20 +1,17 @@
-name: Generate commit map
+name: Reference 3D test
 on: workflow_dispatch
-permissions:
-  contents: write
+permissions: {contents: write}
 jobs:
   generate:
-    if: github.ref_type == 'branch'
+    if: github.ref == 'refs/heads/reference-3d-test'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - name: Scan accessible branches
-        env:
-          PROFILE_SCAN_TOKEN: ${{ secrets.PROFILE_SCAN_TOKEN }}
-        run: python .github/scripts/commit_map.py
-      - name: Commit aggregate map
+      - uses: actions/checkout@v5
+      - uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env: {GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}", USERNAME: "${{ github.repository_owner }}"}
+      - name: Commit reference images
         run: |
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add assets/commit-map.svg
-            git diff --cached --quiet || (git commit -m "Update commit map" && git push origin HEAD:"$GITHUB_REF_NAME")
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile-3d-contrib
+          git diff --cached --quiet || (git commit -m "Generate reference 3D images" && git push origin HEAD:reference-3d-test)
