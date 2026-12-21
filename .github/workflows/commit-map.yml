@@ -8,9 +8,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Scan accessible branches
-        env:
-          PROFILE_SCAN_TOKEN: ${{ secrets.PROFILE_SCAN_TOKEN }}
+      - name: Render published snapshot
         run: python .github/scripts/commit_map.py
       - name: Commit aggregate map
         run: |
